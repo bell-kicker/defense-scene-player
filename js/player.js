@@ -209,6 +209,7 @@
     const active = sceneById(state.activeId) || list[0];
     if (active) renderStage(active);
     syncStick();
+    window.dispatchEvent(new CustomEvent("defense:manifest"));
   }
 
   function syncStick() {
@@ -307,14 +308,18 @@
   document.getElementById("play-all").addEventListener("click", () => {
     playAll();
   });
-  document.getElementById("stop-all").addEventListener("click", () => {
+  function stopAll(except, silent) {
     state.token += 1;
     state.playing = false;
     stageVideo.pause();
-    pauseAll(null);
+    pauseAll(except || null);
     resumeBtn.hidden = true;
     document.getElementById("play-all").disabled = false;
-    setNotice("재생을 멈췄습니다.");
+    if (!silent) setNotice("재생을 멈췄습니다.");
+  }
+
+  document.getElementById("stop-all").addEventListener("click", () => {
+    stopAll();
   });
   stageVersion.addEventListener("change", () => {
     const scene = sceneById(state.activeId);
@@ -329,6 +334,23 @@
   });
   stageVideo.addEventListener("play", () => pauseAll(stageVideo));
   window.addEventListener("resize", syncStick);
+
+  window.DefensePlayer = {
+    manifest: () => state.manifest,
+    activeId: () => state.activeId,
+    activeVersionId: () => stageVersion.value,
+    select(sceneId, versionId) {
+      const scene = sceneById(sceneId);
+      if (!scene) return;
+      if (state.activeId !== sceneId) renderStage(scene);
+      if (versionId && stageVersion.value !== versionId &&
+          scene.versions.some((v) => v.id === versionId)) {
+        stageVersion.value = versionId;
+        stageVersion.dispatchEvent(new Event("change"));
+      }
+    },
+    stop: stopAll,
+  };
 
   loadManifest()
     .then((data) => {

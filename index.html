@@ -11,8 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;family=Noto+Sans+KR:wght@500;700&amp;family=Noto+Serif+KR:wght@700&amp;display=swap">
   <link rel="stylesheet" href="css/screen.css">
+  <link rel="stylesheet" href="css/editor.css">
 </head>
 <body>
   <a class="skip" href="#stage">선택한 영상으로</a>
@@ -31,6 +32,11 @@
   </header>
 
   <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="화면 선택">
+      <button class="tab" id="tab-player" role="tab" type="button" aria-selected="true" aria-controls="panel-player">씬 플레이어</button>
+      <button class="tab" id="tab-editor" role="tab" type="button" aria-selected="false" aria-controls="panel-editor" tabindex="-1">편집·자막 미리보기</button>
+    </div>
+    <div class="tabpanel" id="panel-player" role="tabpanel" aria-labelledby="tab-player">
     <section class="stage" id="stage" aria-label="선택한 씬">
       <div class="stage-frame">
         <video id="stage-video" controls playsinline preload="metadata" poster=""></video>
@@ -47,11 +53,36 @@
     </section>
     <p class="notice" id="notice" role="status"></p>
     <main class="grid" id="grid" aria-label="씬 목록"></main>
+    </div>
+    <div class="tabpanel" id="panel-editor" role="tabpanel" aria-labelledby="tab-editor" hidden>
+      <div class="ed" id="ed">
+        <section class="ed-view" aria-label="미리보기">
+          <div class="ed-frame" id="ed-frame">
+            <video id="ed-video" playsinline preload="metadata"></video>
+            <div class="ed-overlay" id="ed-overlay"></div>
+          </div>
+          <div class="ed-ctrl">
+            <button class="btn ed-play" id="ed-play" type="button">재생</button>
+            <input type="range" id="ed-seek" aria-label="탐색" min="0" max="1" step="0.01" value="0">
+            <output class="ed-time" id="ed-time" aria-label="시간">0:00.0 / 0:00.0</output>
+            <div class="ed-strip" id="ed-strip" aria-label="큐 구간"></div>
+          </div>
+          <label class="ver">버전
+            <select id="ed-version"></select>
+          </label>
+          <div class="ed-tools" id="ed-tools"></div>
+        </section>
+        <section class="ed-side" id="ed-side" aria-label="편집"></section>
+      </div>
+    </div>
     <footer class="colophon">
       <p>국방사업단 홍보영상 씬별 시사. 기본 영상은 각 씬에서 가장 최근 버전이다.</p>
       <p>화면의 로고와 연도, MRO 표기는 후반에 얹는 자리다. 폐기된 F11 모자이크는 넣지 않는다.</p>
     </footer>
   </div>
+  <script src="js/subtitle-plan.js"></script>
+  <script src="js/subtitle-export.js"></script>
   <script src="js/player.js"></script>
+  <script src="js/subtitle-editor.js"></script>
 </body>
 </html>
