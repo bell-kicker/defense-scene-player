@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T16:05:23+09:00",
+  "generatedAt": "2026-11-30T17:28:06+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -13,8 +13,22 @@
       "camera": "바닥을 향한 정지 구도. 암전에서 시작해 분사가 수평으로 들어온다.",
       "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F01-v6-fan-15s--root",
+      "defaultVersionId": "F01-blender-v10--root",
       "versions": [
+        {
+          "id": "F01-blender-v10--root",
+          "label": "루트 · F01-blender-v10 · 11.26 15:32",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-blender-v10--root.mp4",
+          "poster": "posters/F01-blender-v10--root.jpg",
+          "bytes": 10447436,
+          "mtime": "2026-11-26T15:32:53+09:00",
+          "durationSec": 16.0,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": null,
+          "faststart": true
+        },
         {
           "id": "F01-v6-fan-15s--root",
           "label": "루트 · F01-v6-fan-15s · 11.19 15:49",
@@ -279,8 +293,22 @@
       "camera": "눈높이 와이드. 천천히 이동.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F05--video-v1",
+      "defaultVersionId": "F05-jeongsujang-video-v5--root",
       "versions": [
+        {
+          "id": "F05-jeongsujang-video-v5--root",
+          "label": "루트 · F05-jeongsujang-video-v5 · 11.27 16:39",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F05-jeongsujang-video-v5--root.mp4",
+          "poster": "posters/F05-jeongsujang-video-v5--root.jpg",
+          "bytes": 8727044,
+          "mtime": "2026-11-27T16:39:21+09:00",
+          "durationSec": 10.042,
+          "width": 1104,
+          "height": 816,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F05--video-v1",
           "label": "video-v1 · F05 · 11.18 09:21",
@@ -291,6 +319,20 @@
           "durationSec": 8.042,
           "width": 1920,
           "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F05-jeosujo-video-v7-h264--root",
+          "label": "루트 · F05-jeosujo-video-v7-h264 · 11.27 17:36",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F05-jeosujo-video-v7-h264--root.mp4",
+          "poster": "posters/F05-jeosujo-video-v7-h264--root.jpg",
+          "bytes": 22156490,
+          "mtime": "2026-11-27T17:36:44+09:00",
+          "durationSec": 10.048,
+          "width": 1664,
+          "height": 1248,
           "videoCodec": "h264",
           "audioCodec": "aac",
           "faststart": true
@@ -419,8 +461,22 @@
       "camera": "지붕과 병영 옥상, 두 장면을 순차로 컷 연결.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F10--video-v1",
+      "defaultVersionId": "F10-rooftop-polyurea-backward-1080p-final--root",
       "versions": [
+        {
+          "id": "F10-rooftop-polyurea-backward-1080p-final--root",
+          "label": "루트 · F10-rooftop-polyurea-backward-1080p-final · 11.30 15:13",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F10-rooftop-polyurea-backward-1080p-final--root.mp4",
+          "poster": "posters/F10-rooftop-polyurea-backward-1080p-final--root.jpg",
+          "bytes": 10660385,
+          "mtime": "2026-11-30T15:13:19+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F10--video-v1",
           "label": "video-v1 · F10 · 11.18 09:21",
@@ -1301,8 +1357,22 @@
       "camera": "F17과 동일한 고정 카메라. 수위가 내려가며 장소가 바뀐다.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F18-v2--video-v1",
+      "defaultVersionId": "F18-rooftop-parking-forward-1080p-15s-final--root",
       "versions": [
+        {
+          "id": "F18-rooftop-parking-forward-1080p-15s-final--root",
+          "label": "루트 · F18-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
+          "poster": "posters/F18-rooftop-parking-forward-1080p-15s-final--root.jpg",
+          "bytes": 18445137,
+          "mtime": "2026-11-30T17:09:20+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F18-v2--video-v1",
           "label": "video-v1 · F18-v2 · 11.19 15:49",
