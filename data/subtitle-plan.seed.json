@@ -1212,8 +1212,8 @@
       "label": "전환 · 옥상 주차장 폴리우레아 방수",
       "actId": "act4",
       "durationSec": 8,
-      "fileDurationSec": 15.042,
-      "versionId": "F18-rooftop-parking-forward-1080p-15s-final--root",
+      "fileDurationSec": 8.042,
+      "versionId": "F18-v2--video-v1",
       "cues": [
         {
           "id": "F18-c1",
@@ -1245,8 +1245,8 @@
           "id": "F18-c2",
           "role": "sub",
           "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
-          "startSec": 8.0,
-          "endSec": 14.0,
+          "startSec": 7.0,
+          "endSec": 8.0,
           "fontPreset": "gothic",
           "fontSizePx1080": 30,
           "color": "#FFFFFF",

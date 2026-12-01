@@ -1036,6 +1036,20 @@
           "videoCodec": "h264",
           "audioCodec": "aac",
           "faststart": true
+        },
+        {
+          "id": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
+          "label": "루트 · F11A-8-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
+          "poster": "posters/F11A-8-rooftop-parking-forward-1080p-15s-final--root.jpg",
+          "bytes": 18445137,
+          "mtime": "2026-11-30T17:09:20+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
         }
       ]
     },
@@ -1357,22 +1371,8 @@
       "camera": "F17과 동일한 고정 카메라. 수위가 내려가며 장소가 바뀐다.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F18-rooftop-parking-forward-1080p-15s-final--root",
+      "defaultVersionId": "F18-v2--video-v1",
       "versions": [
-        {
-          "id": "F18-rooftop-parking-forward-1080p-15s-final--root",
-          "label": "루트 · F18-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
-          "poster": "posters/F18-rooftop-parking-forward-1080p-15s-final--root.jpg",
-          "bytes": 18445137,
-          "mtime": "2026-11-30T17:09:20+09:00",
-          "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
         {
           "id": "F18-v2--video-v1",
           "label": "video-v1 · F18-v2 · 11.19 15:49",
