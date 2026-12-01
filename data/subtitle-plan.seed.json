@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "project": "defense-promo-2026",
-  "updatedAt": "2026-11-30T17:45:00+09:00",
+  "updatedAt": "2026-12-01T11:14:15+09:00",
   "tone": "documentary",
   "canvas": {
     "width": 1920,
@@ -157,6 +157,8 @@
         "F15",
         "F16",
         "F17",
+        "F17B-1",
+        "F17B-2",
         "F18",
         "F19",
         "F20",
@@ -164,7 +166,7 @@
         "F22",
         "F23"
       ],
-      "targetSec": 95
+      "targetSec": 125
     },
     {
       "id": "act5",
@@ -321,7 +323,7 @@
       "actId": "act1",
       "durationSec": 8,
       "fileDurationSec": 8.042,
-      "versionId": "F04--video-v1",
+      "versionId": "F04-rooftop-ev-f03match-v1-h264--root",
       "cues": [
         {
           "id": "F04-c1",
@@ -357,8 +359,8 @@
       "label": "회사 소개 · 방수",
       "actId": "act2",
       "durationSec": 8,
-      "fileDurationSec": 10.042,
-      "versionId": "F05-jeongsujang-video-v5--root",
+      "fileDurationSec": 8.042,
+      "versionId": "F05-real-korean-weir-v2-h264--root",
       "cues": [
         {
           "id": "F05-c1",
@@ -421,7 +423,7 @@
       "actId": "act2",
       "durationSec": 8,
       "fileDurationSec": 8.042,
-      "versionId": "F06--video-v1",
+      "versionId": "F06-korean-boy-curb-v4-h264--root",
       "cues": [
         {
           "id": "F06-c1",
@@ -495,7 +497,7 @@
       "actId": "act2",
       "durationSec": 8,
       "fileDurationSec": 8.042,
-      "versionId": "F08--video-v1",
+      "versionId": "F08-soil-concrete-walkway-v2-ambient-h264--root",
       "cues": [
         {
           "id": "F08-c1",
@@ -532,7 +534,7 @@
       "actId": "act2",
       "durationSec": 8,
       "fileDurationSec": 8.042,
-      "versionId": "F09--video-v1",
+      "versionId": "F09-rose-tunnel-17design-drone-v4-ambient-h264--root",
       "cues": [
         {
           "id": "F09-c1",
@@ -890,17 +892,43 @@
       "label": "전환 · 몽타주",
       "actId": "act3",
       "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-8-rooftop-graded--graded",
+      "fileDurationSec": 15.042,
+      "versionId": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
       "cues": [
         {
           "id": "F11A-8-c1",
           "role": "main",
-          "text": "옥상 · 도막 시공면",
+          "text": "옥상 주차장 · 폴리우레아 방수",
           "startSec": 1.0,
           "endSec": 6.0,
           "fontPreset": "gothic",
           "fontSizePx1080": 44,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        },
+        {
+          "id": "F11A-8-c2",
+          "role": "sub",
+          "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
+          "startSec": 8.0,
+          "endSec": 14.0,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 30,
           "color": "#FFFFFF",
           "outlineColor": "#000000",
           "outlinePx": 2,
@@ -1144,7 +1172,7 @@
         {
           "id": "F16-c1",
           "role": "main",
-          "text": "수중 EOD 로봇이 계류기뢰를 제거합니다",
+          "text": "수중 EOD, 역량 확보를 추진합니다",
           "startSec": 0.8,
           "endSec": 7.2,
           "fontPreset": "gothic",
@@ -1207,9 +1235,135 @@
       ]
     },
     {
-      "sceneId": "F18",
+      "sceneId": "F17B-1",
       "order": 26,
-      "label": "전환 · 옥상 주차장 폴리우레아 방수",
+      "label": "국방사업단 · 수중 청소로봇 (따개비 B안 1)",
+      "actId": "act4",
+      "durationSec": 15,
+      "fileDurationSec": 8.042,
+      "versionId": "03-hull-robot-climb-1080p--root",
+      "cues": [
+        {
+          "id": "F17B-1-c1",
+          "role": "main",
+          "text": "선체에 붙어 이동하는 수중청소로봇 구상",
+          "startSec": 0.8,
+          "endSec": 5.0,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 44,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        },
+        {
+          "id": "F17B-1-c2",
+          "role": "sub",
+          "text": "개념도(예시)",
+          "startSec": 5.4,
+          "endSec": 7.4,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 30,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        }
+      ]
+    },
+    {
+      "sceneId": "F17B-2",
+      "order": 27,
+      "label": "국방사업단 · 수중 청소로봇 (따개비 B안 2)",
+      "actId": "act4",
+      "durationSec": 15,
+      "fileDurationSec": 8.042,
+      "versionId": "04-hull-robot-barnacle-clean-1080p--root",
+      "cues": [
+        {
+          "id": "F17B-2-c1",
+          "role": "main",
+          "text": "지나는 경로의 따개비만 떼어 내는 구상",
+          "startSec": 0.8,
+          "endSec": 5.0,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 44,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        },
+        {
+          "id": "F17B-2-c2",
+          "role": "sub",
+          "text": "개념도(예시)",
+          "startSec": 5.4,
+          "endSec": 7.4,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 30,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        }
+      ]
+    },
+    {
+      "sceneId": "F18",
+      "order": 28,
+      "label": "전환 · 정박지 도크",
       "actId": "act4",
       "durationSec": 8,
       "fileDurationSec": 8.042,
@@ -1218,9 +1372,9 @@
         {
           "id": "F18-c1",
           "role": "main",
-          "text": "옥상 주차장 바닥에 폴리우레아를 시공합니다",
-          "startSec": 1.0,
-          "endSec": 7.0,
+          "text": "따개비가 떨어진 선체, 물이 빠집니다",
+          "startSec": 0.8,
+          "endSec": 4.0,
           "fontPreset": "gothic",
           "fontSizePx1080": 44,
           "color": "#FFFFFF",
@@ -1244,9 +1398,9 @@
         {
           "id": "F18-c2",
           "role": "sub",
-          "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
-          "startSec": 7.0,
-          "endSec": 8.0,
+          "text": "바다가 물러난 자리, 정박지 도크",
+          "startSec": 4.4,
+          "endSec": 7.6,
           "fontPreset": "gothic",
           "fontSizePx1080": 30,
           "color": "#FFFFFF",
@@ -1271,7 +1425,7 @@
     },
     {
       "sceneId": "F19",
-      "order": 27,
+      "order": 29,
       "label": "국방사업단 · 도장",
       "actId": "act4",
       "durationSec": 8,
@@ -1281,11 +1435,37 @@
         {
           "id": "F19-c1",
           "role": "main",
-          "text": "갠트리가 외판의 녹을 걷고 도장합니다",
+          "text": "외판 도장로봇, 미래형 정비 개념",
           "startSec": 0.8,
           "endSec": 7.2,
           "fontPreset": "gothic",
           "fontSizePx1080": 44,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        },
+        {
+          "id": "F19-c2",
+          "role": "sub",
+          "text": "개념도(예시)",
+          "startSec": 4.4,
+          "endSec": 7.2,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 30,
           "color": "#FFFFFF",
           "outlineColor": "#000000",
           "outlinePx": 2,
@@ -1308,7 +1488,7 @@
     },
     {
       "sceneId": "F20",
-      "order": 28,
+      "order": 30,
       "label": "전환 · 기계실",
       "actId": "act4",
       "durationSec": 8,
@@ -1345,7 +1525,7 @@
     },
     {
       "sceneId": "F21",
-      "order": 29,
+      "order": 31,
       "label": "국방사업단 · 3D 스캔",
       "actId": "act4",
       "durationSec": 8,
@@ -1382,7 +1562,7 @@
     },
     {
       "sceneId": "F22",
-      "order": 30,
+      "order": 32,
       "label": "국방사업단 · MRO",
       "actId": "act4",
       "durationSec": 15,
@@ -1445,7 +1625,7 @@
     },
     {
       "sceneId": "F23",
-      "order": 31,
+      "order": 33,
       "label": "국방사업단 · 3D 프린팅",
       "actId": "act4",
       "durationSec": 8,
@@ -1455,11 +1635,37 @@
         {
           "id": "F23-c1",
           "role": "main",
-          "text": "필요한 부품은 함정 안에서 출력해 장착합니다",
+          "text": "함정 안 3D 프린팅, 부품 자급 구상",
           "startSec": 0.8,
           "endSec": 7.2,
           "fontPreset": "gothic",
           "fontSizePx1080": 44,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlinePx": 2,
+          "shadowPx": 2,
+          "box": {
+            "enabled": false,
+            "color": "#000000",
+            "opacity": 0.55,
+            "padPx": 16
+          },
+          "positionPreset": "bottom",
+          "xPercent": 50,
+          "yPercent": 88,
+          "align": "center",
+          "anchorV": "bottom",
+          "inFadeSec": 0.2,
+          "outFadeSec": 0.2
+        },
+        {
+          "id": "F23-c2",
+          "role": "sub",
+          "text": "개념도(예시)",
+          "startSec": 4.4,
+          "endSec": 7.2,
+          "fontPreset": "gothic",
+          "fontSizePx1080": 30,
           "color": "#FFFFFF",
           "outlineColor": "#000000",
           "outlinePx": 2,
@@ -1482,7 +1688,7 @@
     },
     {
       "sceneId": "F24",
-      "order": 32,
+      "order": 34,
       "label": "로드맵 · 항로",
       "actId": "act5",
       "durationSec": 8,
@@ -1519,7 +1725,7 @@
     },
     {
       "sceneId": "F25",
-      "order": 33,
+      "order": 35,
       "label": "클로징 · 로고",
       "actId": "act5",
       "durationSec": 8,

@@ -3,6 +3,7 @@
 
   const Plan = globalThis.SubtitlePlan;
   const Exp = globalThis.SubtitleExport;
+  const Sync = globalThis.SubtitleSync;
   const $ = (id) => document.getElementById(id);
 
   /* ---------- tabs ---------- */
@@ -113,10 +114,25 @@
     try {
       const res = Plan.save(plan, opts);
       setSaved((res.persisted ? "저장됨 " : "임시 저장 ") + res.updatedAt.slice(11, 16));
+      if (Sync) Sync.changed(plan);
     } catch (err) {
       setSaved("저장 실패");
     }
   }
+  const SYNC_LABEL = {
+    saving: "GitHub 저장 중",
+    ok: "GitHub 저장됨 ",
+    remote: "GitHub 저장본 ",
+    local: "이 기기에만 저장됨 · 토큰 입력 필요 ",
+    fail: "GitHub 저장 실패 · 이 기기에 보관 ",
+  };
+  window.addEventListener("subtitle-sync-status", (event) => {
+    const d = event.detail || {};
+    if (!SYNC_LABEL[d.state]) return;
+    const at = d.state === "saving" ? "" : (d.at || "").slice(11, 16);
+    setSaved(SYNC_LABEL[d.state] + at);
+    if (els.saved) els.saved.dataset.sync = d.state;
+  });
   window.addEventListener("pagehide", () => { if (saveTimer) flushSave(); });
 
   /* ---------- video / overlay ---------- */
@@ -587,6 +603,13 @@
       if (f) await importFile(f);
     });
     mk("가져오기", () => file.click());
+    if (Sync) {
+      mk("GitHub 저장", () => {
+        if (saveTimer) flushSave();
+        else Sync.changed(plan);
+        Sync.save();
+      });
+    }
     mk("씬 초기화", resetScene);
     mk("전체 초기화", resetAll);
     els.saved = el("span", { class: "ed-saved", role: "status", "aria-live": "polite" });
@@ -757,6 +780,7 @@
   function flushSaveOf(next) {
     const res = Plan.save(next, { backup: true });
     setSaved((res.persisted ? "저장됨 " : "임시 저장 ") + res.updatedAt.slice(11, 16));
+    if (Sync) Sync.changed(next);
   }
 
   async function resetScene() {
@@ -776,6 +800,7 @@
       const next = await Plan.resetToSeed();
       adopt(next, true);
       setSaved("저장됨 " + next.updatedAt.slice(11, 16));
+      if (Sync) Sync.changed(next);
     } catch (err) {
       setSaved("초기화 실패");
     }
@@ -816,16 +841,21 @@
   buildTools();
   (async function init() {
     try {
-      plan = await Plan.load();
+      plan = Sync ? await Sync.loadInitial() : await Plan.load();
     } catch (err) {
-      plan = await Plan.loadSeed();
+      try { plan = await Plan.load(); } catch (e) { plan = await Plan.loadSeed(); }
     }
     sceneId = plan.scenes[0].sceneId;
     buildSide();
     fillScenePicker();
-    let stored = false;
-    try { stored = globalThis.localStorage.getItem(Plan.STORAGE_KEY) !== null; } catch (e) { /* storage off */ }
-    if (stored) setSaved("저장됨 " + plan.updatedAt.slice(11, 16));
+    const st = Sync && Sync.getStatus();
+    if (st && SYNC_LABEL[st.state]) {
+      setSaved(SYNC_LABEL[st.state] + (st.state === "saving" ? "" : (st.at || "").slice(11, 16)));
+    } else {
+      let stored = false;
+      try { stored = globalThis.localStorage.getItem(Plan.STORAGE_KEY) !== null; } catch (e) { /* storage off */ }
+      if (stored) setSaved("저장됨 " + plan.updatedAt.slice(11, 16));
+    }
     if (current === "editor" || pendingActivate) activate();
   })();
 })();

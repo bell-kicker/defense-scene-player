@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:28:06+09:00",
+  "generatedAt": "2026-12-01T11:13:39+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -265,8 +265,22 @@
       "camera": "높은 위치에서 옥상 전체를 내려다보는 넓은 전경.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F04--video-v1",
+      "defaultVersionId": "F04-rooftop-ev-f03match-v1-h264--root",
       "versions": [
+        {
+          "id": "F04-rooftop-ev-f03match-v1-h264--root",
+          "label": "루트 · F04-rooftop-ev-f03match-v1-h264 · 11.30 10:11",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F04-rooftop-ev-f03match-v1-h264--root.mp4",
+          "poster": "posters/F04-rooftop-ev-f03match-v1-h264--root.jpg",
+          "bytes": 5904638,
+          "mtime": "2026-11-30T10:11:59+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F04--video-v1",
           "label": "video-v1 · F04 · 11.18 09:21",
@@ -293,8 +307,36 @@
       "camera": "눈높이 와이드. 천천히 이동.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F05-jeongsujang-video-v5--root",
+      "defaultVersionId": "F05-real-korean-weir-v2-h264--root",
       "versions": [
+        {
+          "id": "F05-real-korean-weir-v2-h264--root",
+          "label": "루트 · F05-real-korean-weir-v2-h264 · 11.30 10:16",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F05-real-korean-weir-v2-h264--root.mp4",
+          "poster": "posters/F05-real-korean-weir-v2-h264--root.jpg",
+          "bytes": 12640485,
+          "mtime": "2026-11-30T10:16:55+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F05-jeosujo-video-v7-h264--root",
+          "label": "루트 · F05-jeosujo-video-v7-h264 · 11.27 17:36",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F05-jeosujo-video-v7-h264--root.mp4",
+          "poster": "posters/F05-jeosujo-video-v7-h264--root.jpg",
+          "bytes": 22156490,
+          "mtime": "2026-11-27T17:36:44+09:00",
+          "durationSec": 10.048,
+          "width": 1664,
+          "height": 1248,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F05-jeongsujang-video-v5--root",
           "label": "루트 · F05-jeongsujang-video-v5 · 11.27 16:39",
@@ -322,20 +364,6 @@
           "videoCodec": "h264",
           "audioCodec": "aac",
           "faststart": true
-        },
-        {
-          "id": "F05-jeosujo-video-v7-h264--root",
-          "label": "루트 · F05-jeosujo-video-v7-h264 · 11.27 17:36",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F05-jeosujo-video-v7-h264--root.mp4",
-          "poster": "posters/F05-jeosujo-video-v7-h264--root.jpg",
-          "bytes": 22156490,
-          "mtime": "2026-11-27T17:36:44+09:00",
-          "durationSec": 10.048,
-          "width": 1664,
-          "height": 1248,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
         }
       ]
     },
@@ -349,8 +377,21 @@
       "camera": "지면 가까이 낮은 앵글. 사선 횡단보도를 따라 깊이로 빠진다.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F06--video-v1",
+      "defaultVersionId": "F06-korean-boy-curb-v4-h264--root",
       "versions": [
+        {
+          "id": "F06-korean-boy-curb-v4-h264--root",
+          "label": "루트 · F06-korean-boy-curb-v4-h264 · 11.30 09:45",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F06-korean-boy-curb-v4-h264--root.mp4",
+          "poster": "posters/F06-korean-boy-curb-v4-h264--root.jpg",
+          "bytes": 31373033,
+          "mtime": "2026-11-30T09:45:06+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "faststart": true
+        },
         {
           "id": "F06--video-v1",
           "label": "video-v1 · F06 · 11.18 09:21",
@@ -405,8 +446,22 @@
       "camera": "보행로를 따라 완만하게 나아가는 부감.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F08--video-v1",
+      "defaultVersionId": "F08-soil-concrete-walkway-v2-ambient-h264--root",
       "versions": [
+        {
+          "id": "F08-soil-concrete-walkway-v2-ambient-h264--root",
+          "label": "루트 · F08-soil-concrete-walkway-v2-ambient-h264 · 11.30 11:05",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F08-soil-concrete-walkway-v2-ambient-h264--root.mp4",
+          "poster": "posters/F08-soil-concrete-walkway-v2-ambient-h264--root.jpg",
+          "bytes": 33713732,
+          "mtime": "2026-11-30T11:05:08+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F08--video-v1",
           "label": "video-v1 · F08 · 11.18 09:21",
@@ -433,8 +488,22 @@
       "camera": "장미 터널 중앙에서 앞으로 곧게 나아간다.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F09--video-v1",
+      "defaultVersionId": "F09-rose-tunnel-17design-drone-v4-ambient-h264--root",
       "versions": [
+        {
+          "id": "F09-rose-tunnel-17design-drone-v4-ambient-h264--root",
+          "label": "루트 · F09-rose-tunnel-17design-drone-v4-ambient-h264 · 11.30 11:05",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F09-rose-tunnel-17design-drone-v4-ambient-h264--root.mp4",
+          "poster": "posters/F09-rose-tunnel-17design-drone-v4-ambient-h264--root.jpg",
+          "bytes": 24550579,
+          "mtime": "2026-11-30T11:05:09+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F09--video-v1",
           "label": "video-v1 · F09 · 11.18 09:21",
@@ -979,8 +1048,22 @@
       "camera": "옥상 도막 질감을 가까이 보는 몽타주 컷.",
       "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F11A-8-rooftop-graded--graded",
+      "defaultVersionId": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
       "versions": [
+        {
+          "id": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
+          "label": "루트 · F11A-8-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
+          "poster": "posters/F11A-8-rooftop-parking-forward-1080p-15s-final--root.jpg",
+          "bytes": 18445137,
+          "mtime": "2026-11-30T17:09:20+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F11A-8-rooftop-graded--graded",
           "label": "그레이드 · F11A-8-rooftop-graded · 11.19 01:49",
@@ -1031,20 +1114,6 @@
           "bytes": 10903282,
           "mtime": "2026-11-18T17:56:20+09:00",
           "durationSec": 6.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
-          "label": "루트 · F11A-8-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
-          "poster": "posters/F11A-8-rooftop-parking-forward-1080p-15s-final--root.jpg",
-          "bytes": 18445137,
-          "mtime": "2026-11-30T17:09:20+09:00",
-          "durationSec": 15.042,
           "width": 1920,
           "height": 1088,
           "videoCodec": "h264",
@@ -1362,8 +1431,134 @@
       ]
     },
     {
-      "id": "F18",
+      "id": "F17B-1",
       "order": 26,
+      "title": "F17B-1",
+      "part": "국방사업단 · 수중 청소로봇 (따개비 B안 1)",
+      "group": "국방사업단",
+      "description": "자석 무한궤도 수중청소로봇이 멈춘 함정 선체에 붙어 이동한다",
+      "camera": "선체 한쪽 면을 먼 거리에서 보며 함정을 따라 조금씩 이동.",
+      "duration": 15,
+      "status": "ok",
+      "defaultVersionId": "03-hull-robot-climb-1080p--root",
+      "versions": [
+        {
+          "id": "03-hull-robot-climb-1080p--root",
+          "label": "루트 · 03-hull-robot-climb-1080p · 11.30 13:17",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/03-hull-robot-climb-1080p--root.mp4",
+          "poster": "posters/03-hull-robot-climb-1080p--root.jpg",
+          "bytes": 13503356,
+          "mtime": "2026-11-30T13:17:57+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "hull-robot-B1-flush-1080p-v2--root",
+          "label": "루트 · hull-robot-B1-flush-1080p-v2 · 11.30 11:42",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/hull-robot-B1-flush-1080p-v2--root.mp4",
+          "poster": "posters/hull-robot-B1-flush-1080p-v2--root.jpg",
+          "bytes": 26816716,
+          "mtime": "2026-11-30T11:42:35+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "hull-robot-B1-attach-drive-1080p--root",
+          "label": "루트 · hull-robot-B1-attach-drive-1080p · 11.30 11:29",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/hull-robot-B1-attach-drive-1080p--root.mp4",
+          "poster": "posters/hull-robot-B1-attach-drive-1080p--root.jpg",
+          "bytes": 27825547,
+          "mtime": "2026-11-30T11:29:23+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
+    },
+    {
+      "id": "F17B-2",
+      "order": 27,
+      "title": "F17B-2",
+      "part": "국방사업단 · 수중 청소로봇 (따개비 B안 2)",
+      "group": "국방사업단",
+      "description": "로봇이 선체를 따라 이동하며 지나는 경로의 따개비만 떼어 낸다",
+      "camera": "선체 한쪽 면을 먼 거리에서 보며 로봇 진행 방향으로 조금씩 이동.",
+      "duration": 15,
+      "status": "ok",
+      "defaultVersionId": "04-hull-robot-barnacle-clean-1080p--root",
+      "versions": [
+        {
+          "id": "04-hull-robot-barnacle-clean-1080p--root",
+          "label": "루트 · 04-hull-robot-barnacle-clean-1080p · 11.30 13:17",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/04-hull-robot-barnacle-clean-1080p--root.mp4",
+          "poster": "posters/04-hull-robot-barnacle-clean-1080p--root.jpg",
+          "bytes": 26928577,
+          "mtime": "2026-11-30T13:17:57+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "hull-robot-B2-same-robot-clean-1080p-v4--root",
+          "label": "루트 · hull-robot-B2-same-robot-clean-1080p-v4 · 11.30 11:44",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/hull-robot-B2-same-robot-clean-1080p-v4--root.mp4",
+          "poster": "posters/hull-robot-B2-same-robot-clean-1080p-v4--root.jpg",
+          "bytes": 26026787,
+          "mtime": "2026-11-30T11:44:45+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "hull-robot-B2-same-robot-clean-1080p-v3--root",
+          "label": "루트 · hull-robot-B2-same-robot-clean-1080p-v3 · 11.30 11:43",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/hull-robot-B2-same-robot-clean-1080p-v3--root.mp4",
+          "poster": "posters/hull-robot-B2-same-robot-clean-1080p-v3--root.jpg",
+          "bytes": 25280466,
+          "mtime": "2026-11-30T11:43:29+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "hull-robot-B2-brush-suction-clean-1080p--root",
+          "label": "루트 · hull-robot-B2-brush-suction-clean-1080p · 11.30 11:29",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/hull-robot-B2-brush-suction-clean-1080p--root.mp4",
+          "poster": "posters/hull-robot-B2-brush-suction-clean-1080p--root.jpg",
+          "bytes": 29665244,
+          "mtime": "2026-11-30T11:29:23+09:00",
+          "durationSec": 8.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "order": 28,
       "title": "F18",
       "part": "전환 · 정박지 도크",
       "group": "국방사업단",
@@ -1405,7 +1600,7 @@
     },
     {
       "id": "F19",
-      "order": 27,
+      "order": 29,
       "title": "F19",
       "part": "국방사업단 · 도장",
       "group": "국방사업단",
@@ -1447,7 +1642,7 @@
     },
     {
       "id": "F20",
-      "order": 28,
+      "order": 30,
       "title": "F20",
       "part": "전환 · 기계실",
       "group": "국방사업단",
@@ -1489,7 +1684,7 @@
     },
     {
       "id": "F21",
-      "order": 29,
+      "order": 31,
       "title": "F21",
       "part": "국방사업단 · 3D 스캔",
       "group": "국방사업단",
@@ -1531,7 +1726,7 @@
     },
     {
       "id": "F22",
-      "order": 30,
+      "order": 32,
       "title": "F22",
       "part": "국방사업단 · MRO",
       "group": "국방사업단",
@@ -1573,7 +1768,7 @@
     },
     {
       "id": "F23",
-      "order": 31,
+      "order": 33,
       "title": "F23",
       "part": "국방사업단 · 3D 프린팅",
       "group": "국방사업단",
@@ -1615,7 +1810,7 @@
     },
     {
       "id": "F24",
-      "order": 32,
+      "order": 34,
       "title": "F24",
       "part": "로드맵 · 항로",
       "group": "클로징",
@@ -1657,7 +1852,7 @@
     },
     {
       "id": "F25",
-      "order": 33,
+      "order": 35,
       "title": "F25",
       "part": "클로징 · 로고",
       "group": "클로징",

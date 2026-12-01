@@ -10,6 +10,8 @@
   const sceneIds = Array.from({ length: 25 }, (_, index) =>
     "F" + String(index + 1).padStart(2, "0"));
   sceneIds.splice(10, 1, ...Array.from({ length: 8 }, (_, index) => "F11A-" + (index + 1)), "F11C");
+  // 따개비 B안 2컷은 F17과 F18 사이에 들어간다.
+  sceneIds.splice(sceneIds.indexOf("F17") + 1, 0, "F17B-1", "F17B-2");
 
   const memory = new Map();
   const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
@@ -174,9 +176,36 @@
     return false;
   }
 
+  // Fit an older plan (for example one saved before scenes were added) onto the
+  // current scene list. Scenes keep their saved cues; missing scenes come from base.
+  function migrate(saved, base) {
+    if (validate(saved).ok) return saved;
+    if (!object(saved) || !Array.isArray(saved.scenes) || !validate(base).ok) return null;
+    const next = clone(base);
+    for (const key of ["tone", "defaults", "fontPresets"]) {
+      if (saved[key] === undefined) continue;
+      const trial = { ...next, [key]: clone(saved[key]) };
+      if (validate(trial).ok) next[key] = trial[key];
+    }
+    next.scenes = next.scenes.map((scene) => {
+      const old = saved.scenes.find((item) => object(item) && item.sceneId === scene.sceneId);
+      if (!old) return scene;
+      const merged = { ...clone(old), sceneId: scene.sceneId, order: scene.order, actId: scene.actId };
+      const trial = { ...next, scenes: next.scenes.map((item) => item.sceneId === scene.sceneId ? merged : item) };
+      return validate(trial).ok ? merged : scene;
+    });
+    if (typeof saved.updatedAt === "string" && /T.*\+09:00$/.test(saved.updatedAt)) next.updatedAt = saved.updatedAt;
+    return validate(next).ok ? next : null;
+  }
+
   async function load() {
     const saved = read(STORAGE_KEY);
-    return saved === null ? loadSeed() : assertValid(JSON.parse(saved));
+    if (saved === null) return loadSeed();
+    const parsed = JSON.parse(saved);
+    if (validate(parsed).ok) return parsed;
+    const fitted = migrate(parsed, await loadSeed());
+    if (!fitted) throw Object.assign(new Error("Saved plan does not fit the scene list"), validate(parsed));
+    return fitted;
   }
 
   function save(plan, { backup = false } = {}) {
@@ -273,8 +302,8 @@
   }
 
   root.SubtitlePlan = {
-    SCHEMA_VERSION, STORAGE_KEY, BACKUP_KEY, loadSeed, load, save, resetToSeed,
-    validate, assertValid, getScene, upsertCue, addCue, deleteCue, duplicateCue, updateCue,
+    SCHEMA_VERSION, STORAGE_KEY, BACKUP_KEY, SCENE_IDS: sceneIds.slice(), loadSeed, load, save, resetToSeed,
+    validate, assertValid, migrate, read, write, getScene, upsertCue, addCue, deleteCue, duplicateCue, updateCue,
     defaultCue, clone,
   };
 })(globalThis);
