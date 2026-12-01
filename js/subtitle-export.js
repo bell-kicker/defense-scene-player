@@ -6,9 +6,10 @@
   const round = (value, places = 3) => Number(value.toFixed(places));
   const toMs = seconds => Math.round(seconds * 1000);
 
-  function toJSON(plan) {
+  function toJSON(plan, versionIdForScene = () => null) {
     const copy = root.SubtitlePlan.clone(root.SubtitlePlan.assertValid(plan));
     for (const scene of copy.scenes) {
+      scene.versionId = versionIdForScene(scene.sceneId) ?? scene.versionId;
       scene.durationSec = round(scene.durationSec);
       scene.fileDurationSec = round(scene.fileDurationSec);
       if (scene.trim) {

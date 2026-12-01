@@ -45,9 +45,7 @@
         <p class="stage-kicker"><span id="stage-id">—</span><span id="stage-part"></span></p>
         <h2 id="stage-desc"></h2>
         <p class="camera" id="stage-camera"></p>
-        <label class="ver">버전
-          <select id="stage-version"></select>
-        </label>
+        <div class="ver"><div id="stage-version"></div></div>
         <button class="btn btn-resume" id="resume" type="button" hidden>이어서 재생</button>
       </div>
     </section>
@@ -67,21 +65,34 @@
             <output class="ed-time" id="ed-time" aria-label="시간">0:00.0 / 0:00.0</output>
             <div class="ed-strip" id="ed-strip" aria-label="큐 구간"></div>
           </div>
-          <label class="ver">버전
-            <select id="ed-version"></select>
-          </label>
+          <div class="ver"><div id="ed-version"></div></div>
           <div class="ed-tools" id="ed-tools"></div>
         </section>
         <section class="ed-side" id="ed-side" aria-label="편집"></section>
       </div>
     </div>
     <footer class="colophon">
-      <p>국방사업단 홍보영상 씬별 시사. 기본 영상은 각 씬에서 가장 최근 버전이다.</p>
+      <p>국방사업단 홍보영상 씬별 시사.</p>
       <p>화면의 로고와 연도, MRO 표기는 후반에 얹는 자리다. 폐기된 F11 모자이크는 넣지 않는다.</p>
+      <div class="bl-tools" id="bl-tools">
+        <input type="password" id="bl-token" aria-label="토큰" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+        <button type="button" class="bl-clear" id="bl-token-clear" aria-label="토큰 삭제">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+        </button>
+        <span class="bl-status" id="bl-status" data-state="idle" role="img" aria-label="저장">
+          <svg class="i-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>
+          <svg class="i-fail" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+          <i class="i-busy" aria-hidden="true"></i>
+        </span>
+      </div>
     </footer>
   </div>
   <script src="js/subtitle-plan.js"></script>
   <script src="js/subtitle-export.js"></script>
+  <script src="js/baseline.js"></script>
+  <script src="js/baseline-save.js"></script>
+  <script src="js/baseline-ui.js"></script>
+  <script src="js/version-strip.js"></script>
   <script src="js/player.js"></script>
   <script src="js/subtitle-editor.js"></script>
 </body>

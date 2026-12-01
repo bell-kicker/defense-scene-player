@@ -275,17 +275,10 @@
   }
 
   function loadVideo(scene, versionId) {
-    verSel.replaceChildren();
     const versions = scene && scene.status === "ok" ? scene.versions : [];
-    versions.forEach((v) => {
-      const o = document.createElement("option");
-      o.value = v.id;
-      o.textContent = v.label;
-      verSel.append(o);
-    });
-    verSel.disabled = !versions.length;
-    const pick = versions.find((v) => v.id === versionId) || versions[0] || null;
-    if (pick) verSel.value = pick.id;
+    const preferred = versions.length ? globalThis.DefenseBaseline?.resolve(scene) : null;
+    const pick = versions.find((v) => v.id === versionId) || preferred || versions[0] || null;
+    globalThis.DefenseVersionStrip.fill(verSel, scene, pick && pick.id);
     applyVersion(pick);
   }
   function applyVersion(version) {
@@ -579,7 +572,10 @@
       tools.append(b);
       return b;
     };
-    mk("JSON 보내기", () => download("subtitle-plan.json", Exp.toJSON(plan), "application/json"));
+    mk("JSON 보내기", () => {
+      const json = Exp.toJSON(plan, (id) => globalThis.DefenseBaseline?.versionIdForExport(mScene(id)));
+      download("subtitle-plan.json", json, "application/json");
+    });
     mk("씬 ASS", () => download(sceneId + ".ass", Exp.sceneToASS(plan, sceneId), "text/plain"));
     mk("씬 SRT", () => download(sceneId + ".srt", Exp.sceneToSRT(plan, sceneId), "text/plain"));
     mk("전체 ASS", () => download("defense-promo.ass", Exp.planToASS(plan), "text/plain"));

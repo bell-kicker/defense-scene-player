@@ -27,13 +27,14 @@
   }
 
   function defaultVersion(scene) {
+    if (globalThis.DefenseBaseline) return globalThis.DefenseBaseline.resolve(scene);
     return scene && scene.versions && scene.versions[0] ? scene.versions[0] : null;
   }
 
   function selectedVersion(scene, select) {
     if (!scene || !scene.versions || !scene.versions.length) return null;
     const id = select && select.value;
-    return scene.versions.find((v) => v.id === id) || scene.versions[0];
+    return scene.versions.find((v) => v.id === id) || defaultVersion(scene);
   }
 
   function setNotice(text) {
@@ -65,23 +66,9 @@
     });
   }
 
-  function fillSelect(select, scene) {
-    select.replaceChildren();
-    if (!scene || scene.status !== "ok" || !scene.versions.length) {
-      const opt = document.createElement("option");
-      opt.textContent = "영상 준비 중";
-      select.append(opt);
-      select.disabled = true;
-      return;
-    }
-    select.disabled = false;
-    scene.versions.forEach((version, index) => {
-      const opt = document.createElement("option");
-      opt.value = version.id;
-      opt.textContent = version.label;
-      if (index === 0) opt.selected = true;
-      select.append(opt);
-    });
+  function fillSelect(strip, scene) {
+    const preferred = scene && scene.status === "ok" ? defaultVersion(scene) : null;
+    globalThis.DefenseVersionStrip.fill(strip, scene, preferred && preferred.id);
   }
 
   function renderStage(scene) {
@@ -108,7 +95,7 @@
 
   function bindCard(card, scene) {
     const video = card.querySelector("video");
-    const select = card.querySelector("select");
+    const select = card.querySelector(".vstrip");
     if (select) {
       select.addEventListener("change", () => {
         const version = selectedVersion(scene, select);
@@ -193,11 +180,9 @@
       });
       const title = document.createElement("h3");
       title.textContent = scene.description || scene.id;
-      const label = document.createElement("label");
+      const label = document.createElement("div");
       label.className = "ver";
-      label.append(document.createTextNode("버전"));
-      const select = document.createElement("select");
-      select.setAttribute("aria-label", scene.id + " 버전");
+      const select = document.createElement("div");
       fillSelect(select, scene);
       label.append(select);
       body.append(kicker, title, label);
@@ -327,7 +312,7 @@
     if (version) applyToVideo(stageVideo, version);
     const card = document.getElementById("card-" + state.activeId);
     if (!card) return;
-    const select = card.querySelector("select");
+    const select = card.querySelector(".vstrip");
     const video = card.querySelector("video");
     if (select) select.value = stageVersion.value;
     if (video && version) applyToVideo(video, version);
@@ -353,7 +338,8 @@
   };
 
   loadManifest()
-    .then((data) => {
+    .then(async (data) => {
+      await globalThis.DefenseBaseline?.loadFrom();
       state.manifest = data;
       if (data.title) document.title = data.title;
       render();
