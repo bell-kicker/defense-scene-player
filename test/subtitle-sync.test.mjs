@@ -59,21 +59,16 @@ function setup({ remote = shared, stored = {}, token } = {}) {
     remote: () => file, puts: () => calls.filter((c) => c.init.method === "PUT") };
 }
 
-test("seed and shared plan are valid and exclude F11A-8 and keep the other F11 scenes and remaining barnacle B scene between F17 and F18", () => {
+test("seed and shared plans retain the 33 numbered scenes with clips", () => {
   const { Plan } = setup();
   for (const plan of [seed, shared]) {
-    const result = Plan.validate(plan);
-    assert.deepEqual([...result.errors], []);
+    assert.deepEqual([...Plan.validate(plan).errors], []);
     const ids = plan.scenes.map((s) => s.sceneId);
-    assert.equal(ids.length, 33);
-    assert.equal(ids[0], "F01");
-    assert.ok(!ids.includes("F11A-8") && !ids.includes("F17B-1"));
-    assert.deepEqual(ids.slice(ids.indexOf("F10"), ids.indexOf("F12") + 1),
-      ["F10", "F11A-1", "F11A-2", "F11A-3", "F11A-4", "F11A-5", "F11A-6", "F11A-7", "F11C", "F12"]);
-    assert.deepEqual(ids.slice(ids.indexOf("F17"), ids.indexOf("F17") + 3), ["F17", "F17B-2", "F18"]);
+    assert.deepEqual(ids, Array.from({ length: 35 }, (_, index) =>
+      "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F18" && id !== "F26"));
   }
-  const f18 = shared.scenes.find((s) => s.sceneId === "F18");
-  assert.ok(!f18.label.includes("옥상") && f18.cues.every((c) => !c.text.includes("옥상")));
+  const f28 = shared.scenes.find((s) => s.sceneId === "F28");
+  assert.ok(!f28.label.includes("옥상") && f28.cues.every((c) => !c.text.includes("옥상")));
 });
 
 test("opens the shared GitHub plan on a fresh device", async () => {
@@ -87,7 +82,7 @@ test("opens the shared GitHub plan on a fresh device", async () => {
 test("an edit with a token is written to data/subtitle-plan.json and loads on another device", async () => {
   const a = setup({ token: "t" });
   const plan = await a.Sync.loadInitial();
-  plan.scenes.find((s) => s.sceneId === "F18").cues[0].text = "수정 문구";
+  plan.scenes.find((s) => s.sceneId === "F28").cues[0].text = "수정 문구";
   a.Plan.save(plan);
   a.Sync.changed(plan);
   await a.Sync.save();
@@ -100,7 +95,7 @@ test("an edit with a token is written to data/subtitle-plan.json and loads on an
   assert.equal(a.statuses.at(-1), "ok");
   const b = setup({ remote: a.remote().plan });
   const other = await b.Sync.loadInitial();
-  assert.equal(other.scenes.find((s) => s.sceneId === "F18").cues[0].text, "수정 문구");
+  assert.equal(other.scenes.find((s) => s.sceneId === "F28").cues[0].text, "수정 문구");
 });
 
 test("without a token edits stay on this device as pending and nothing is pushed", async () => {
@@ -133,7 +128,7 @@ test("a pre-sync localStorage draft keeps PD edits on top of the shared plan", a
   const { Sync, timers } = setup({ token: "t", stored: { [draftKey]: JSON.stringify(draft) } });
   const plan = await Sync.loadInitial();
   assert.equal(plan.scenes.find((s) => s.sceneId === "F06").cues[0].text, "PD 수정");
-  assert.equal(plan.scenes.find((s) => s.sceneId === "F18").label, "전환 · 정박지 도크");
+  assert.equal(plan.scenes.find((s) => s.sceneId === "F28").label, "전환 · 정박지 도크");
   assert.equal(plan.scenes.length, 33);
   assert.equal(Sync.isPending(), true);
   assert.ok(timers.length > 0);
@@ -142,6 +137,6 @@ test("a pre-sync localStorage draft keeps PD edits on top of the shared plan", a
 test("an untouched pre-sync draft simply opens the shared plan", async () => {
   const { Sync } = setup({ stored: { [draftKey]: JSON.stringify(legacy) } });
   const plan = await Sync.loadInitial();
-  assert.equal(plan.scenes.find((s) => s.sceneId === "F18").cues[0].text, shared.scenes.find((s) => s.sceneId === "F18").cues[0].text);
+  assert.equal(plan.scenes.find((s) => s.sceneId === "F28").cues[0].text, shared.scenes.find((s) => s.sceneId === "F28").cues[0].text);
   assert.equal(Sync.isPending(), false);
 });

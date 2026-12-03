@@ -134,17 +134,17 @@
       "id": "act3",
       "title": "핵심 기술·시공",
       "sceneIds": [
-        "F11A-1",
-        "F11A-2",
-        "F11A-3",
-        "F11A-4",
-        "F11A-5",
-        "F11A-6",
-        "F11A-7",
-        "F11A-8",
-        "F11C",
+        "F11",
         "F12",
-        "F13"
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21"
       ],
       "targetSec": 151
     },
@@ -153,16 +153,16 @@
       "title": "국방·해군 특수 적용",
       "sceneIds": [
         "F10",
-        "F14",
-        "F15",
-        "F16",
-        "F17",
-        "F18",
-        "F19",
-        "F20",
-        "F21",
         "F22",
-        "F23"
+        "F23",
+        "F24",
+        "F25",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33"
       ],
       "targetSec": 95
     },
@@ -170,8 +170,8 @@
       "id": "act5",
       "title": "클로징",
       "sceneIds": [
-        "F24",
-        "F25"
+        "F34",
+        "F35"
       ],
       "targetSec": 16
     }
@@ -600,7 +600,7 @@
       ]
     },
     {
-      "sceneId": "F11A-1",
+      "sceneId": "F11",
       "order": 11,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -609,7 +609,7 @@
       "versionId": "F11A-1-parking-graded--graded",
       "cues": [
         {
-          "id": "F11A-1-c1",
+          "id": "F11-c1",
           "role": "titleCard",
           "text": "하나의 재료, 여러 현장",
           "startSec": 0.6,
@@ -635,7 +635,7 @@
           "outFadeSec": 0.4
         },
         {
-          "id": "F11A-1-c2",
+          "id": "F11-c2",
           "role": "main",
           "text": "옥상 주차장 · 도막 마감면",
           "startSec": 4.6,
@@ -663,7 +663,7 @@
       ]
     },
     {
-      "sceneId": "F11A-2",
+      "sceneId": "F12",
       "order": 12,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -672,7 +672,7 @@
       "versionId": "F11A-2-waterplant-graded--graded",
       "cues": [
         {
-          "id": "F11A-2-c1",
+          "id": "F12-c1",
           "role": "main",
           "text": "정수장 수조 · 방수 마감면",
           "startSec": 1.0,
@@ -700,7 +700,7 @@
       ]
     },
     {
-      "sceneId": "F11A-3",
+      "sceneId": "F13",
       "order": 13,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -709,7 +709,7 @@
       "versionId": "F11A-3-crosswalk-graded--graded",
       "cues": [
         {
-          "id": "F11A-3-c1",
+          "id": "F13-c1",
           "role": "main",
           "text": "횡단보도 · 미끄럼방지 포장면",
           "startSec": 1.0,
@@ -737,7 +737,7 @@
       ]
     },
     {
-      "sceneId": "F11A-4",
+      "sceneId": "F14",
       "order": 14,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -746,7 +746,7 @@
       "versionId": "F11A-4-playground-graded--graded",
       "cues": [
         {
-          "id": "F11A-4-c1",
+          "id": "F14-c1",
           "role": "main",
           "text": "놀이터 · 코르크 포장면",
           "startSec": 1.0,
@@ -774,7 +774,7 @@
       ]
     },
     {
-      "sceneId": "F11A-5",
+      "sceneId": "F15",
       "order": 15,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -783,7 +783,7 @@
       "versionId": "F11A-5-track-graded--graded",
       "cues": [
         {
-          "id": "F11A-5-c1",
+          "id": "F15-c1",
           "role": "main",
           "text": "육상 트랙 · 탄성 포장면",
           "startSec": 1.0,
@@ -811,7 +811,7 @@
       ]
     },
     {
-      "sceneId": "F11A-6",
+      "sceneId": "F16",
       "order": 16,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -820,7 +820,7 @@
       "versionId": "F11A-6-walkway-graded--graded",
       "cues": [
         {
-          "id": "F11A-6-c1",
+          "id": "F16-c1",
           "role": "main",
           "text": "하천변 보행로 · 흙콘크리트",
           "startSec": 1.0,
@@ -848,7 +848,7 @@
       ]
     },
     {
-      "sceneId": "F11A-7",
+      "sceneId": "F17",
       "order": 17,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -857,7 +857,7 @@
       "versionId": "F11A-7-rosetunnel-graded--graded",
       "cues": [
         {
-          "id": "F11A-7-c1",
+          "id": "F17-c1",
           "role": "main",
           "text": "야간 장미 터널 · 스탬프 바닥",
           "startSec": 1.0,
@@ -885,7 +885,7 @@
       ]
     },
     {
-      "sceneId": "F11A-8",
+      "sceneId": "F18",
       "order": 18,
       "label": "전환 · 몽타주",
       "actId": "act3",
@@ -894,7 +894,7 @@
       "versionId": "F11A-8-rooftop-graded--graded",
       "cues": [
         {
-          "id": "F11A-8-c1",
+          "id": "F18-c1",
           "role": "main",
           "text": "옥상 · 도막 시공면",
           "startSec": 1.0,
@@ -922,7 +922,7 @@
       ]
     },
     {
-      "sceneId": "F11C",
+      "sceneId": "F19",
       "order": 19,
       "label": "전환 · 핸드 마감",
       "actId": "act3",
@@ -931,7 +931,7 @@
       "versionId": "F11C-handworker-v2--root",
       "cues": [
         {
-          "id": "F11C-c1",
+          "id": "F19-c1",
           "role": "main",
           "text": "세부 마감은 작업자의 손으로 완성합니다",
           "startSec": 1.0,
@@ -957,7 +957,7 @@
           "outFadeSec": 0.2
         },
         {
-          "id": "F11C-c2",
+          "id": "F19-c2",
           "role": "sub",
           "text": "도막 바닥 핸드 마감 공정",
           "startSec": 8.0,
@@ -985,7 +985,7 @@
       ]
     },
     {
-      "sceneId": "F12",
+      "sceneId": "F20",
       "order": 20,
       "label": "전환 · 도장면 확대",
       "actId": "act3",
@@ -994,7 +994,7 @@
       "versionId": "F12-v2--video-v1",
       "cues": [
         {
-          "id": "F12-c1",
+          "id": "F20-c1",
           "role": "main",
           "text": "가까이서 본 도막 표면, 입자가 층을 이룹니다",
           "startSec": 0.8,
@@ -1022,7 +1022,7 @@
       ]
     },
     {
-      "sceneId": "F13",
+      "sceneId": "F21",
       "order": 21,
       "label": "전환 · 스케일 반전",
       "actId": "act3",
@@ -1031,7 +1031,7 @@
       "versionId": "F13-v2--video-v1",
       "cues": [
         {
-          "id": "F13-c1",
+          "id": "F21-c1",
           "role": "main",
           "text": "작은 입자에서 시흥, 한반도, 지구까지",
           "startSec": 0.8,
@@ -1059,7 +1059,7 @@
       ]
     },
     {
-      "sceneId": "F14",
+      "sceneId": "F22",
       "order": 22,
       "label": "국방사업단 · 바다로",
       "actId": "act4",
@@ -1068,7 +1068,7 @@
       "versionId": "F14--video-v1",
       "cues": [
         {
-          "id": "F14-c1",
+          "id": "F22-c1",
           "role": "titleCard",
           "text": "국방사업단\n해상 임무에서 함정 정비까지",
           "startSec": 0.6,
@@ -1096,7 +1096,7 @@
       ]
     },
     {
-      "sceneId": "F15",
+      "sceneId": "F23",
       "order": 23,
       "label": "국방사업단 · 함정",
       "actId": "act4",
@@ -1105,7 +1105,7 @@
       "versionId": "F15-v2--video-v1",
       "cues": [
         {
-          "id": "F15-c1",
+          "id": "F23-c1",
           "role": "main",
           "text": "바다를 가르는 함정",
           "startSec": 0.8,
@@ -1133,7 +1133,7 @@
       ]
     },
     {
-      "sceneId": "F16",
+      "sceneId": "F24",
       "order": 24,
       "label": "국방사업단 · 수중 EOD",
       "actId": "act4",
@@ -1142,7 +1142,7 @@
       "versionId": "F16-v2--video-v1",
       "cues": [
         {
-          "id": "F16-c1",
+          "id": "F24-c1",
           "role": "main",
           "text": "수중 EOD 로봇이 계류기뢰를 제거합니다",
           "startSec": 0.8,
@@ -1170,7 +1170,7 @@
       ]
     },
     {
-      "sceneId": "F17",
+      "sceneId": "F25",
       "order": 25,
       "label": "국방사업단 · 소해함",
       "actId": "act4",
@@ -1179,7 +1179,7 @@
       "versionId": "F17-v2--video-v1",
       "cues": [
         {
-          "id": "F17-c1",
+          "id": "F25-c1",
           "role": "main",
           "text": "소해함이 떠오른 기뢰를 인양합니다",
           "startSec": 0.8,
@@ -1207,7 +1207,7 @@
       ]
     },
     {
-      "sceneId": "F18",
+      "sceneId": "F28",
       "order": 26,
       "label": "전환 · 옥상 주차장 폴리우레아 방수",
       "actId": "act4",
@@ -1216,7 +1216,7 @@
       "versionId": "F18-v2--video-v1",
       "cues": [
         {
-          "id": "F18-c1",
+          "id": "F28-c1",
           "role": "main",
           "text": "옥상 주차장 바닥에 폴리우레아를 시공합니다",
           "startSec": 1.0,
@@ -1242,7 +1242,7 @@
           "outFadeSec": 0.2
         },
         {
-          "id": "F18-c2",
+          "id": "F28-c2",
           "role": "sub",
           "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
           "startSec": 7.0,
@@ -1270,7 +1270,7 @@
       ]
     },
     {
-      "sceneId": "F19",
+      "sceneId": "F29",
       "order": 27,
       "label": "국방사업단 · 도장",
       "actId": "act4",
@@ -1279,7 +1279,7 @@
       "versionId": "F19-v2--video-v1",
       "cues": [
         {
-          "id": "F19-c1",
+          "id": "F29-c1",
           "role": "main",
           "text": "갠트리가 외판의 녹을 걷고 도장합니다",
           "startSec": 0.8,
@@ -1307,7 +1307,7 @@
       ]
     },
     {
-      "sceneId": "F20",
+      "sceneId": "F30",
       "order": 28,
       "label": "전환 · 기계실",
       "actId": "act4",
@@ -1316,7 +1316,7 @@
       "versionId": "F20-v2--video-v1",
       "cues": [
         {
-          "id": "F20-c1",
+          "id": "F30-c1",
           "role": "main",
           "text": "외판 안쪽, 기계실로 이어집니다",
           "startSec": 0.8,
@@ -1344,7 +1344,7 @@
       ]
     },
     {
-      "sceneId": "F21",
+      "sceneId": "F31",
       "order": 29,
       "label": "국방사업단 · 3D 스캔",
       "actId": "act4",
@@ -1353,7 +1353,7 @@
       "versionId": "F21-v2--video-v1",
       "cues": [
         {
-          "id": "F21-c1",
+          "id": "F31-c1",
           "role": "main",
           "text": "임펠러를 3D 스캔으로 정밀하게 측정합니다",
           "startSec": 0.8,
@@ -1381,7 +1381,7 @@
       ]
     },
     {
-      "sceneId": "F22",
+      "sceneId": "F32",
       "order": 30,
       "label": "국방사업단 · MRO",
       "actId": "act4",
@@ -1390,7 +1390,7 @@
       "versionId": "F22-v2--video-v1",
       "cues": [
         {
-          "id": "F22-c1",
+          "id": "F32-c1",
           "role": "main",
           "text": "스캔 데이터는 연구소를 거쳐 함정으로 돌아옵니다",
           "startSec": 1.0,
@@ -1416,7 +1416,7 @@
           "outFadeSec": 0.2
         },
         {
-          "id": "F22-c2",
+          "id": "F32-c2",
           "role": "sub",
           "text": "MRO · 함정 정비 체계",
           "startSec": 9.0,
@@ -1444,7 +1444,7 @@
       ]
     },
     {
-      "sceneId": "F23",
+      "sceneId": "F33",
       "order": 31,
       "label": "국방사업단 · 3D 프린팅",
       "actId": "act4",
@@ -1453,7 +1453,7 @@
       "versionId": "F23-v2--video-v1",
       "cues": [
         {
-          "id": "F23-c1",
+          "id": "F33-c1",
           "role": "main",
           "text": "필요한 부품은 함정 안에서 출력해 장착합니다",
           "startSec": 0.8,
@@ -1481,7 +1481,7 @@
       ]
     },
     {
-      "sceneId": "F24",
+      "sceneId": "F34",
       "order": 32,
       "label": "로드맵 · 항로",
       "actId": "act5",
@@ -1490,7 +1490,7 @@
       "versionId": "F24-v2--video-v1",
       "cues": [
         {
-          "id": "F24-c1",
+          "id": "F34-c1",
           "role": "titleCard",
           "text": "로드맵\n앞으로의 항로",
           "startSec": 0.8,
@@ -1518,7 +1518,7 @@
       ]
     },
     {
-      "sceneId": "F25",
+      "sceneId": "F35",
       "order": 33,
       "label": "클로징 · 로고",
       "actId": "act5",
@@ -1527,7 +1527,7 @@
       "versionId": "F25--video-v1",
       "cues": [
         {
-          "id": "F25-c1",
+          "id": "F35-c1",
           "role": "titleCard",
           "text": "국방사업단\n함정의 다음 항해를 함께 준비합니다",
           "startSec": 1.0,

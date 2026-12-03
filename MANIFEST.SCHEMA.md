@@ -49,7 +49,7 @@ Times are Asia/Seoul. `versions` is ordered newest mtime first. The default vers
 | `generatedAt` | string | When this file was written, ISO 8601 with `+09:00`. |
 | `title` | string | Page title. |
 | `scenes` | array | Storyboard order. |
-| `scenes[].id` | string | Scene id, such as `F01`, `F11A-3`, `F11C`. |
+| `scenes[].id` | string | Scene id, from `F01` through `F35`. |
 | `scenes[].order` | number | 1-based conti order. |
 | `scenes[].title` | string | Short title. The player uses the scene id. |
 | `scenes[].description` | string | One-line Korean description. |
