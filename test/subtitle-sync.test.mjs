@@ -59,7 +59,7 @@ function setup({ remote = shared, stored = {}, token } = {}) {
     remote: () => file, puts: () => calls.filter((c) => c.init.method === "PUT") };
 }
 
-test("seed and shared plans retain the 33 numbered scenes with clips", () => {
+test("seed and shared plans retain the 33 numbered scenes covered by the subtitle plans", () => {
   const { Plan } = setup();
   for (const plan of [seed, shared]) {
     assert.deepEqual([...Plan.validate(plan).errors], []);
