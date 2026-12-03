@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:51:06+09:00",
+  "generatedAt": "2026-12-03T17:17:29+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1756,12 +1756,26 @@
       "title": "F33",
       "part": "국방사업단 · MRO",
       "group": "국방사업단",
-      "description": "스캔 데이터가 우주와 연구소를 거쳐 함정으로 돌아온다",
-      "camera": "후진 줌아웃 후 데이터 빛줄기를 따라 창원 쪽 연구소로 갔다가 함정으로 귀환.",
+      "description": "기관실에서 노트북 화면으로 임펠러 3D 스캔 데이터를 확인한다",
+      "camera": "두 정비병과 노트북을 함께 보여 주고, 화면 속 임펠러 스캔 형상을 가까이 보여 준다.",
       "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F33-v2--video-v1",
+      "defaultVersionId": "F33-take1--root",
       "versions": [
+        {
+          "id": "F33-take1--root",
+          "label": "F33 1차본 (PD 확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F33-take1--root.mp4",
+          "poster": "posters/F33-take1--root.jpg",
+          "bytes": 20949642,
+          "mtime": "2026-12-03T17:16:43+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F33-v2--video-v1",
           "label": "video-v1 · F33-v2 · 11.19 15:07",
