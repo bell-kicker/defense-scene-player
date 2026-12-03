@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:13:39+09:00",
+  "generatedAt": "2026-12-03T10:21:00+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -13,8 +13,22 @@
       "camera": "바닥을 향한 정지 구도. 암전에서 시작해 분사가 수평으로 들어온다.",
       "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F01-blender-v10--root",
+      "defaultVersionId": "F01-v18-take9--root",
       "versions": [
+        {
+          "id": "F01-v18-take9--root",
+          "label": "F01 v18 9차 (PD 따봉)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F01-v18-take9--root.mp4",
+          "poster": "posters/F01-v18-take9--root.jpg",
+          "bytes": 16179343,
+          "mtime": "2026-12-03T10:12:59+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1056,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F01-blender-v10--root",
           "label": "루트 · F01-blender-v10 · 11.26 15:32",
@@ -1496,8 +1510,22 @@
       "camera": "선체 한쪽 면을 먼 거리에서 보며 로봇 진행 방향으로 조금씩 이동.",
       "duration": 15,
       "status": "ok",
-      "defaultVersionId": "04-hull-robot-barnacle-clean-1080p--root",
+      "defaultVersionId": "B2-v14b-take1--root",
       "versions": [
+        {
+          "id": "B2-v14b-take1--root",
+          "label": "B2 v14b 영상 1차 (확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/B2-v14b-take1--root.mp4",
+          "poster": "posters/B2-v14b-take1--root.jpg",
+          "bytes": 47794300,
+          "mtime": "2026-12-02T17:39:49+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1088,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "04-hull-robot-barnacle-clean-1080p--root",
           "label": "루트 · 04-hull-robot-barnacle-clean-1080p · 11.30 13:17",
