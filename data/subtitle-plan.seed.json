@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "project": "defense-promo-2026",
-  "updatedAt": "2026-12-03T10:49:59+09:00",
+  "updatedAt": "2026-12-03T10:58:49+09:00",
   "tone": "documentary",
   "canvas": {
     "width": 1920,
@@ -141,12 +141,11 @@
         "F11A-5",
         "F11A-6",
         "F11A-7",
-        "F11A-8",
         "F11C",
         "F12",
         "F13"
       ],
-      "targetSec": 151
+      "targetSec": 136
     },
     {
       "id": "act4",
@@ -886,71 +885,8 @@
       ]
     },
     {
-      "sceneId": "F11A-8",
-      "order": 18,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.042,
-      "versionId": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
-      "cues": [
-        {
-          "id": "F11A-8-c1",
-          "role": "main",
-          "text": "옥상 주차장 · 폴리우레아 방수",
-          "startSec": 1,
-          "endSec": 6,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        },
-        {
-          "id": "F11A-8-c2",
-          "role": "sub",
-          "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
-          "startSec": 8,
-          "endSec": 14,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 30,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
       "sceneId": "F11C",
-      "order": 19,
+      "order": 18,
       "label": "전환 · 핸드 마감",
       "actId": "act3",
       "durationSec": 15,
@@ -1013,7 +949,7 @@
     },
     {
       "sceneId": "F12",
-      "order": 20,
+      "order": 19,
       "label": "전환 · 도장면 확대",
       "actId": "act3",
       "durationSec": 8,
@@ -1050,7 +986,7 @@
     },
     {
       "sceneId": "F13",
-      "order": 21,
+      "order": 20,
       "label": "전환 · 스케일 반전",
       "actId": "act3",
       "durationSec": 8,
@@ -1087,7 +1023,7 @@
     },
     {
       "sceneId": "F14",
-      "order": 22,
+      "order": 21,
       "label": "국방사업단 · 바다로",
       "actId": "act4",
       "durationSec": 8,
@@ -1124,7 +1060,7 @@
     },
     {
       "sceneId": "F15",
-      "order": 23,
+      "order": 22,
       "label": "국방사업단 · 함정",
       "actId": "act4",
       "durationSec": 8,
@@ -1161,7 +1097,7 @@
     },
     {
       "sceneId": "F16",
-      "order": 24,
+      "order": 23,
       "label": "국방사업단 · 수중 EOD",
       "actId": "act4",
       "durationSec": 8,
@@ -1198,7 +1134,7 @@
     },
     {
       "sceneId": "F17",
-      "order": 25,
+      "order": 24,
       "label": "국방사업단 · 소해함",
       "actId": "act4",
       "durationSec": 8,
@@ -1235,7 +1171,7 @@
     },
     {
       "sceneId": "F17B-2",
-      "order": 26,
+      "order": 25,
       "label": "국방사업단 · 수중 청소로봇 (따개비 B안 2)",
       "actId": "act4",
       "durationSec": 15,
@@ -1298,7 +1234,7 @@
     },
     {
       "sceneId": "F18",
-      "order": 27,
+      "order": 26,
       "label": "전환 · 정박지 도크",
       "actId": "act4",
       "durationSec": 8,
@@ -1361,7 +1297,7 @@
     },
     {
       "sceneId": "F19",
-      "order": 28,
+      "order": 27,
       "label": "국방사업단 · 도장",
       "actId": "act4",
       "durationSec": 8,
@@ -1424,7 +1360,7 @@
     },
     {
       "sceneId": "F20",
-      "order": 29,
+      "order": 28,
       "label": "전환 · 기계실",
       "actId": "act4",
       "durationSec": 8,
@@ -1461,7 +1397,7 @@
     },
     {
       "sceneId": "F21",
-      "order": 30,
+      "order": 29,
       "label": "국방사업단 · 3D 스캔",
       "actId": "act4",
       "durationSec": 8,
@@ -1498,7 +1434,7 @@
     },
     {
       "sceneId": "F22",
-      "order": 31,
+      "order": 30,
       "label": "국방사업단 · MRO",
       "actId": "act4",
       "durationSec": 15,
@@ -1561,7 +1497,7 @@
     },
     {
       "sceneId": "F23",
-      "order": 32,
+      "order": 31,
       "label": "국방사업단 · 3D 프린팅",
       "actId": "act4",
       "durationSec": 8,
@@ -1624,7 +1560,7 @@
     },
     {
       "sceneId": "F24",
-      "order": 33,
+      "order": 32,
       "label": "로드맵 · 항로",
       "actId": "act5",
       "durationSec": 8,
@@ -1661,7 +1597,7 @@
     },
     {
       "sceneId": "F25",
-      "order": 34,
+      "order": 33,
       "label": "클로징 · 로고",
       "actId": "act5",
       "durationSec": 8,

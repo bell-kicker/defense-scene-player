@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:49:59+09:00",
+  "generatedAt": "2026-12-03T10:58:49+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1053,92 +1053,8 @@
       ]
     },
     {
-      "id": "F11A-8",
-      "order": 18,
-      "title": "F11A-8",
-      "part": "전환 · 몽타주",
-      "group": "표면 몽타주",
-      "description": "몽타주. 옥상 도막",
-      "camera": "옥상 도막 질감을 가까이 보는 몽타주 컷.",
-      "duration": 15,
-      "status": "ok",
-      "defaultVersionId": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
-      "versions": [
-        {
-          "id": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
-          "label": "루트 · F11A-8-rooftop-parking-forward-1080p-15s-final · 11.30 17:09",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F18-rooftop-parking-forward-1080p-15s-final--root.mp4",
-          "poster": "posters/F11A-8-rooftop-parking-forward-1080p-15s-final--root.jpg",
-          "bytes": 18445137,
-          "mtime": "2026-11-30T17:09:20+09:00",
-          "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F11A-8-rooftop-graded--graded",
-          "label": "그레이드 · F11A-8-rooftop-graded · 11.19 01:49",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F11A-8-rooftop-graded--graded.mp4",
-          "poster": "posters/F11A-8-rooftop-graded--graded.jpg",
-          "bytes": 30596482,
-          "mtime": "2026-11-19T01:49:58+09:00",
-          "durationSec": 15.061,
-          "width": 1920,
-          "height": 1080,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F11A-8-rooftop--final15-audio",
-          "label": "환경음 15초 · F11A-8-rooftop · 11.18 18:43",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F11A-8-rooftop--final15-audio.mp4",
-          "poster": "posters/F11A-8-rooftop--final15-audio.jpg",
-          "bytes": 28447885,
-          "mtime": "2026-11-18T18:43:44+09:00",
-          "durationSec": 15.061,
-          "width": 1920,
-          "height": 1080,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F11A-8-rooftop--final15",
-          "label": "파이널 15초 · F11A-8-rooftop · 11.18 18:13",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F11A-8-rooftop--final15.mp4",
-          "poster": "posters/F11A-8-rooftop--final15.jpg",
-          "bytes": 28359660,
-          "mtime": "2026-11-18T18:13:40+09:00",
-          "durationSec": 15.061,
-          "width": 1920,
-          "height": 1080,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F11A-8-rooftop--clips",
-          "label": "초기 클립 · F11A-8-rooftop · 11.18 17:56",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F11A-8-rooftop--clips.mp4",
-          "poster": "posters/F11A-8-rooftop--clips.jpg",
-          "bytes": 10903282,
-          "mtime": "2026-11-18T17:56:20+09:00",
-          "durationSec": 6.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        }
-      ]
-    },
-    {
       "id": "F11C",
-      "order": 19,
+      "order": 18,
       "title": "F11C",
       "part": "전환 · 핸드 마감",
       "group": "표면 몽타주",
@@ -1208,7 +1124,7 @@
     },
     {
       "id": "F12",
-      "order": 20,
+      "order": 19,
       "title": "F12",
       "part": "전환 · 도장면 확대",
       "group": "스케일 전환",
@@ -1250,7 +1166,7 @@
     },
     {
       "id": "F13",
-      "order": 21,
+      "order": 20,
       "title": "F13",
       "part": "전환 · 스케일 반전",
       "group": "스케일 전환",
@@ -1292,7 +1208,7 @@
     },
     {
       "id": "F14",
-      "order": 22,
+      "order": 21,
       "title": "F14",
       "part": "국방사업단 · 바다로",
       "group": "국방사업단",
@@ -1320,7 +1236,7 @@
     },
     {
       "id": "F15",
-      "order": 23,
+      "order": 22,
       "title": "F15",
       "part": "국방사업단 · 함정",
       "group": "국방사업단",
@@ -1362,7 +1278,7 @@
     },
     {
       "id": "F16",
-      "order": 24,
+      "order": 23,
       "title": "F16",
       "part": "국방사업단 · 수중 EOD",
       "group": "국방사업단",
@@ -1404,7 +1320,7 @@
     },
     {
       "id": "F17",
-      "order": 25,
+      "order": 24,
       "title": "F17",
       "part": "국방사업단 · 소해함",
       "group": "국방사업단",
@@ -1446,7 +1362,7 @@
     },
     {
       "id": "F17B-2",
-      "order": 26,
+      "order": 25,
       "title": "F17B-2",
       "part": "국방사업단 · 수중 청소로봇 (따개비 B안 2)",
       "group": "국방사업단",
@@ -1530,7 +1446,7 @@
     },
     {
       "id": "F18",
-      "order": 27,
+      "order": 26,
       "title": "F18",
       "part": "전환 · 정박지 도크",
       "group": "국방사업단",
@@ -1572,7 +1488,7 @@
     },
     {
       "id": "F19",
-      "order": 28,
+      "order": 27,
       "title": "F19",
       "part": "국방사업단 · 도장",
       "group": "국방사업단",
@@ -1614,7 +1530,7 @@
     },
     {
       "id": "F20",
-      "order": 29,
+      "order": 28,
       "title": "F20",
       "part": "전환 · 기계실",
       "group": "국방사업단",
@@ -1656,7 +1572,7 @@
     },
     {
       "id": "F21",
-      "order": 30,
+      "order": 29,
       "title": "F21",
       "part": "국방사업단 · 3D 스캔",
       "group": "국방사업단",
@@ -1698,7 +1614,7 @@
     },
     {
       "id": "F22",
-      "order": 31,
+      "order": 30,
       "title": "F22",
       "part": "국방사업단 · MRO",
       "group": "국방사업단",
@@ -1740,7 +1656,7 @@
     },
     {
       "id": "F23",
-      "order": 32,
+      "order": 31,
       "title": "F23",
       "part": "국방사업단 · 3D 프린팅",
       "group": "국방사업단",
@@ -1782,7 +1698,7 @@
     },
     {
       "id": "F24",
-      "order": 33,
+      "order": 32,
       "title": "F24",
       "part": "로드맵 · 항로",
       "group": "클로징",
@@ -1824,7 +1740,7 @@
     },
     {
       "id": "F25",
-      "order": 34,
+      "order": 33,
       "title": "F25",
       "part": "클로징 · 로고",
       "group": "클로징",
