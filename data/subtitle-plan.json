@@ -161,8 +161,8 @@
         "F29",
         "F30",
         "F31",
-        "F32",
-        "F33"
+        "F33",
+        "F34"
       ],
       "targetSec": 125
     },
@@ -170,8 +170,8 @@
       "id": "act5",
       "title": "클로징",
       "sceneIds": [
-        "F34",
-        "F35"
+        "F35",
+        "F36"
       ],
       "targetSec": 16
     }
@@ -1433,7 +1433,7 @@
       ]
     },
     {
-      "sceneId": "F32",
+      "sceneId": "F33",
       "order": 30,
       "label": "국방사업단 · MRO",
       "actId": "act4",
@@ -1442,7 +1442,7 @@
       "versionId": "F22-v2--video-v1",
       "cues": [
         {
-          "id": "F32-c1",
+          "id": "F33-c1",
           "role": "main",
           "text": "스캔 데이터는 연구소를 거쳐 함정으로 돌아옵니다",
           "startSec": 1,
@@ -1468,7 +1468,7 @@
           "outFadeSec": 0.2
         },
         {
-          "id": "F32-c2",
+          "id": "F33-c2",
           "role": "sub",
           "text": "MRO · 함정 정비 체계",
           "startSec": 9,
@@ -1496,7 +1496,7 @@
       ]
     },
     {
-      "sceneId": "F33",
+      "sceneId": "F34",
       "order": 31,
       "label": "국방사업단 · 3D 프린팅",
       "actId": "act4",
@@ -1505,7 +1505,7 @@
       "versionId": "F23-v2--video-v1",
       "cues": [
         {
-          "id": "F33-c1",
+          "id": "F34-c1",
           "role": "main",
           "text": "함정 안 3D 프린팅, 부품 자급 구상",
           "startSec": 0.8,
@@ -1531,7 +1531,7 @@
           "outFadeSec": 0.2
         },
         {
-          "id": "F33-c2",
+          "id": "F34-c2",
           "role": "sub",
           "text": "개념도(예시)",
           "startSec": 0.8,
@@ -1559,7 +1559,7 @@
       ]
     },
     {
-      "sceneId": "F34",
+      "sceneId": "F35",
       "order": 32,
       "label": "로드맵 · 항로",
       "actId": "act5",
@@ -1568,7 +1568,7 @@
       "versionId": "F24-v2--video-v1",
       "cues": [
         {
-          "id": "F34-c1",
+          "id": "F35-c1",
           "role": "titleCard",
           "text": "로드맵\n앞으로의 항로",
           "startSec": 0.8,
@@ -1596,7 +1596,7 @@
       ]
     },
     {
-      "sceneId": "F35",
+      "sceneId": "F36",
       "order": 33,
       "label": "클로징 · 로고",
       "actId": "act5",
@@ -1605,7 +1605,7 @@
       "versionId": "F25--video-v1",
       "cues": [
         {
-          "id": "F35-c1",
+          "id": "F36-c1",
           "role": "titleCard",
           "text": "국방사업단\n함정의 다음 항해를 함께 준비합니다",
           "startSec": 1,

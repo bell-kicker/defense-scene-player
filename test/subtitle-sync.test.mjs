@@ -64,8 +64,8 @@ test("seed and shared plans retain the 33 numbered scenes with clips", () => {
   for (const plan of [seed, shared]) {
     assert.deepEqual([...Plan.validate(plan).errors], []);
     const ids = plan.scenes.map((s) => s.sceneId);
-    assert.deepEqual(ids, Array.from({ length: 35 }, (_, index) =>
-      "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F18" && id !== "F26"));
+    assert.deepEqual(ids, Array.from({ length: 36 }, (_, index) =>
+      "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F18" && id !== "F26" && id !== "F32"));
   }
   const f28 = shared.scenes.find((s) => s.sceneId === "F28");
   assert.ok(!f28.label.includes("옥상") && f28.cues.every((c) => !c.text.includes("옥상")));
