@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:15:19+09:00",
+  "generatedAt": "2026-12-03T11:25:32+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -232,6 +232,20 @@
           "poster": "posters/F02-v1-take3--root.jpg",
           "bytes": 5776936,
           "mtime": "2026-12-03T11:09:22+09:00",
+          "durationSec": 15.042,
+          "width": 1920,
+          "height": 1056,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F02-v1-take2--root",
+          "label": "F02 v1 2차본 (PD 👍)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F02-v1-take2--root.mp4",
+          "poster": "posters/F02-v1-take2--root.jpg",
+          "bytes": 6302090,
+          "mtime": "2026-12-03T11:07:09+09:00",
           "durationSec": 15.042,
           "width": 1920,
           "height": 1056,
