@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:16:52+09:00",
+  "generatedAt": "2026-12-03T15:47:44+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1620,8 +1620,22 @@
       "camera": "작업자가 왼쪽에서 들어와 화면을 가리고 오른쪽으로 빠져나가는 한 컷.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F30-v2--video-v1",
+      "defaultVersionId": "F30-take8--root",
       "versions": [
+        {
+          "id": "F30-take8--root",
+          "label": "F30 8차본 (PD 확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F30-take8--root.mp4",
+          "poster": "posters/F30-take8--root.jpg",
+          "bytes": 17367791,
+          "mtime": "2026-12-03T15:46:53+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F30-v2--video-v1",
           "label": "video-v1 · F30-v2 · 11.19 15:03",
