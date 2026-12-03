@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:25:32+09:00",
+  "generatedAt": "2026-12-03T13:10:36+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1272,8 +1272,22 @@
       "camera": "낙하 후 바다 위 고정 카메라. 함번호·부대 표식 없음.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F15-v2--video-v1",
+      "defaultVersionId": "F15-take1--root",
       "versions": [
+        {
+          "id": "F15-take1--root",
+          "label": "F15 1차본 (PD 👍)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F15-take1--root.mp4",
+          "poster": "posters/F15-take1--root.jpg",
+          "bytes": 52350420,
+          "mtime": "2026-12-03T13:09:48+09:00",
+          "durationSec": 15.0,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F15-v2--video-v1",
           "label": "video-v1 · F15-v2 · 11.19 15:44",
