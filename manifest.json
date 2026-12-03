@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:47:44+09:00",
+  "generatedAt": "2026-12-03T16:18:25+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1676,8 +1676,22 @@
       "camera": "부품 주위를 도는 느린 움직임. 금빛 와이어프레임.",
       "duration": 8,
       "status": "ok",
-      "defaultVersionId": "F31-v2--video-v1",
+      "defaultVersionId": "F31-take2--root",
       "versions": [
+        {
+          "id": "F31-take2--root",
+          "label": "F31 2차본 (PD 확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F31-take2--root.mp4",
+          "poster": "posters/F31-take2--root.jpg",
+          "bytes": 22021846,
+          "mtime": "2026-12-03T16:18:04+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F31-v2--video-v1",
           "label": "video-v1 · F31-v2 · 11.19 15:05",
