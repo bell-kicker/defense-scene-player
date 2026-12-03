@@ -8,10 +8,9 @@
   const positions = ["topLeft", "top", "topRight", "left", "center", "right",
     "bottomLeft", "bottom", "bottomRight", "custom"];
   const sceneIds = Array.from({ length: 25 }, (_, index) =>
-    "F" + String(index + 1).padStart(2, "0"));
-  sceneIds.splice(10, 1, ...Array.from({ length: 8 }, (_, index) => "F11A-" + (index + 1)), "F11C");
-  // 따개비 B안 2컷은 F17과 F18 사이에 들어간다.
-  sceneIds.splice(sceneIds.indexOf("F17") + 1, 0, "F17B-1", "F17B-2");
+    "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F11");
+  // 따개비 B안 2번 컷은 F17과 F18 사이에 들어간다.
+  sceneIds.splice(sceneIds.indexOf("F17") + 1, 0, "F17B-2");
 
   const memory = new Map();
   const object = value => value !== null && typeof value === "object" && !Array.isArray(value);

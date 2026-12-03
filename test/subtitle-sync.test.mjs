@@ -59,14 +59,14 @@ function setup({ remote = shared, stored = {}, token } = {}) {
     remote: () => file, puts: () => calls.filter((c) => c.init.method === "PUT") };
 }
 
-test("seed and shared plan are valid and include barnacle B scenes between F17 and F18", () => {
+test("seed and shared plan are valid and include the remaining barnacle B scene between F17 and F18", () => {
   const { Plan } = setup();
   for (const plan of [seed, shared]) {
     const result = Plan.validate(plan);
     assert.deepEqual([...result.errors], []);
     const ids = plan.scenes.map((s) => s.sceneId);
-    assert.equal(ids.length, 35);
-    assert.deepEqual(ids.slice(ids.indexOf("F17"), ids.indexOf("F17") + 4), ["F17", "F17B-1", "F17B-2", "F18"]);
+    assert.equal(ids.length, 25);
+    assert.deepEqual(ids.slice(ids.indexOf("F17"), ids.indexOf("F17") + 3), ["F17", "F17B-2", "F18"]);
   }
   const f18 = shared.scenes.find((s) => s.sceneId === "F18");
   assert.ok(!f18.label.includes("옥상") && f18.cues.every((c) => !c.text.includes("옥상")));
@@ -130,7 +130,7 @@ test("a pre-sync localStorage draft keeps PD edits on top of the shared plan", a
   const plan = await Sync.loadInitial();
   assert.equal(plan.scenes.find((s) => s.sceneId === "F06").cues[0].text, "PD 수정");
   assert.equal(plan.scenes.find((s) => s.sceneId === "F18").label, "전환 · 정박지 도크");
-  assert.equal(plan.scenes.length, 35);
+  assert.equal(plan.scenes.length, 25);
   assert.equal(Sync.isPending(), true);
   assert.ok(timers.length > 0);
 });

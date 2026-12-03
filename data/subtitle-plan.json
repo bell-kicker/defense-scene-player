@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "project": "defense-promo-2026",
-  "updatedAt": "2026-12-01T11:14:15+09:00",
+  "updatedAt": "2026-12-03T10:40:52+09:00",
   "tone": "documentary",
   "canvas": {
     "width": 1920,
@@ -134,15 +134,6 @@
       "id": "act3",
       "title": "핵심 기술·시공",
       "sceneIds": [
-        "F11A-1",
-        "F11A-2",
-        "F11A-3",
-        "F11A-4",
-        "F11A-5",
-        "F11A-6",
-        "F11A-7",
-        "F11A-8",
-        "F11C",
         "F12",
         "F13"
       ],
@@ -157,7 +148,6 @@
         "F15",
         "F16",
         "F17",
-        "F17B-1",
         "F17B-2",
         "F18",
         "F19",
@@ -602,419 +592,8 @@
       ]
     },
     {
-      "sceneId": "F11A-1",
-      "order": 11,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-1-parking-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-1-c1",
-          "role": "titleCard",
-          "text": "하나의 재료, 여러 현장",
-          "startSec": 0.6,
-          "endSec": 4.0,
-          "fontPreset": "serif",
-          "fontSizePx1080": 56,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "topLeft",
-          "xPercent": 6,
-          "yPercent": 10,
-          "align": "left",
-          "anchorV": "top",
-          "inFadeSec": 0.4,
-          "outFadeSec": 0.4
-        },
-        {
-          "id": "F11A-1-c2",
-          "role": "main",
-          "text": "옥상 주차장 · 도막 마감면",
-          "startSec": 4.6,
-          "endSec": 10.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-2",
-      "order": 12,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-2-waterplant-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-2-c1",
-          "role": "main",
-          "text": "정수장 수조 · 방수 마감면",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-3",
-      "order": 13,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-3-crosswalk-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-3-c1",
-          "role": "main",
-          "text": "횡단보도 · 미끄럼방지 포장면",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-4",
-      "order": 14,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-4-playground-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-4-c1",
-          "role": "main",
-          "text": "놀이터 · 코르크 포장면",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-5",
-      "order": 15,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-5-track-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-5-c1",
-          "role": "main",
-          "text": "육상 트랙 · 탄성 포장면",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-6",
-      "order": 16,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-6-walkway-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-6-c1",
-          "role": "main",
-          "text": "하천변 보행로 · 흙콘크리트",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-7",
-      "order": 17,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.061,
-      "versionId": "F11A-7-rosetunnel-graded--graded",
-      "cues": [
-        {
-          "id": "F11A-7-c1",
-          "role": "main",
-          "text": "야간 장미 터널 · 스탬프 바닥",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11A-8",
-      "order": 18,
-      "label": "전환 · 몽타주",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.042,
-      "versionId": "F11A-8-rooftop-parking-forward-1080p-15s-final--root",
-      "cues": [
-        {
-          "id": "F11A-8-c1",
-          "role": "main",
-          "text": "옥상 주차장 · 폴리우레아 방수",
-          "startSec": 1.0,
-          "endSec": 6.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        },
-        {
-          "id": "F11A-8-c2",
-          "role": "sub",
-          "text": "바닥을 덮는 도막이 물의 침투를 막습니다",
-          "startSec": 8.0,
-          "endSec": 14.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 30,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F11C",
-      "order": 19,
-      "label": "전환 · 핸드 마감",
-      "actId": "act3",
-      "durationSec": 15,
-      "fileDurationSec": 15.042,
-      "versionId": "F11C-handworker-v2--root",
-      "cues": [
-        {
-          "id": "F11C-c1",
-          "role": "main",
-          "text": "세부 마감은 작업자의 손으로 완성합니다",
-          "startSec": 1.0,
-          "endSec": 7.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        },
-        {
-          "id": "F11C-c2",
-          "role": "sub",
-          "text": "도막 바닥 핸드 마감 공정",
-          "startSec": 8.0,
-          "endSec": 13.0,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 30,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
       "sceneId": "F12",
-      "order": 20,
+      "order": 11,
       "label": "전환 · 도장면 확대",
       "actId": "act3",
       "durationSec": 8,
@@ -1051,7 +630,7 @@
     },
     {
       "sceneId": "F13",
-      "order": 21,
+      "order": 12,
       "label": "전환 · 스케일 반전",
       "actId": "act3",
       "durationSec": 8,
@@ -1088,7 +667,7 @@
     },
     {
       "sceneId": "F14",
-      "order": 22,
+      "order": 13,
       "label": "국방사업단 · 바다로",
       "actId": "act4",
       "durationSec": 8,
@@ -1125,7 +704,7 @@
     },
     {
       "sceneId": "F15",
-      "order": 23,
+      "order": 14,
       "label": "국방사업단 · 함정",
       "actId": "act4",
       "durationSec": 8,
@@ -1162,7 +741,7 @@
     },
     {
       "sceneId": "F16",
-      "order": 24,
+      "order": 15,
       "label": "국방사업단 · 수중 EOD",
       "actId": "act4",
       "durationSec": 8,
@@ -1199,7 +778,7 @@
     },
     {
       "sceneId": "F17",
-      "order": 25,
+      "order": 16,
       "label": "국방사업단 · 소해함",
       "actId": "act4",
       "durationSec": 8,
@@ -1235,71 +814,8 @@
       ]
     },
     {
-      "sceneId": "F17B-1",
-      "order": 26,
-      "label": "국방사업단 · 수중 청소로봇 (따개비 B안 1)",
-      "actId": "act4",
-      "durationSec": 15,
-      "fileDurationSec": 8.042,
-      "versionId": "03-hull-robot-climb-1080p--root",
-      "cues": [
-        {
-          "id": "F17B-1-c1",
-          "role": "main",
-          "text": "선체에 붙어 이동하는 수중청소로봇 구상",
-          "startSec": 0.8,
-          "endSec": 7.2,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 44,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        },
-        {
-          "id": "F17B-1-c2",
-          "role": "sub",
-          "text": "개념도(예시)",
-          "startSec": 0.8,
-          "endSec": 7.2,
-          "fontPreset": "gothic",
-          "fontSizePx1080": 28,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "topRight",
-          "xPercent": 94,
-          "yPercent": 10,
-          "align": "right",
-          "anchorV": "top",
-          "inFadeSec": 0.2,
-          "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
       "sceneId": "F17B-2",
-      "order": 27,
+      "order": 17,
       "label": "국방사업단 · 수중 청소로봇 (따개비 B안 2)",
       "actId": "act4",
       "durationSec": 15,
@@ -1362,7 +878,7 @@
     },
     {
       "sceneId": "F18",
-      "order": 28,
+      "order": 18,
       "label": "전환 · 정박지 도크",
       "actId": "act4",
       "durationSec": 8,
@@ -1425,7 +941,7 @@
     },
     {
       "sceneId": "F19",
-      "order": 29,
+      "order": 19,
       "label": "국방사업단 · 도장",
       "actId": "act4",
       "durationSec": 8,
@@ -1488,7 +1004,7 @@
     },
     {
       "sceneId": "F20",
-      "order": 30,
+      "order": 20,
       "label": "전환 · 기계실",
       "actId": "act4",
       "durationSec": 8,
@@ -1525,7 +1041,7 @@
     },
     {
       "sceneId": "F21",
-      "order": 31,
+      "order": 21,
       "label": "국방사업단 · 3D 스캔",
       "actId": "act4",
       "durationSec": 8,
@@ -1562,7 +1078,7 @@
     },
     {
       "sceneId": "F22",
-      "order": 32,
+      "order": 22,
       "label": "국방사업단 · MRO",
       "actId": "act4",
       "durationSec": 15,
@@ -1625,7 +1141,7 @@
     },
     {
       "sceneId": "F23",
-      "order": 33,
+      "order": 23,
       "label": "국방사업단 · 3D 프린팅",
       "actId": "act4",
       "durationSec": 8,
@@ -1688,7 +1204,7 @@
     },
     {
       "sceneId": "F24",
-      "order": 34,
+      "order": 24,
       "label": "로드맵 · 항로",
       "actId": "act5",
       "durationSec": 8,
@@ -1725,7 +1241,7 @@
     },
     {
       "sceneId": "F25",
-      "order": 35,
+      "order": 25,
       "label": "클로징 · 로고",
       "actId": "act5",
       "durationSec": 8,
