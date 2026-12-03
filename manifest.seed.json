@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:17:29+09:00",
+  "generatedAt": "2026-12-03T19:02:46+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1754,7 +1754,7 @@
       "id": "F33",
       "order": 33,
       "title": "F33",
-      "part": "국방사업단 · MRO",
+      "part": "국방사업단 · 우주로 상승 (와이어프레임 / 스캔 데이터 전송)",
       "group": "국방사업단",
       "description": "기관실에서 노트북 화면으로 임펠러 3D 스캔 데이터를 확인한다",
       "camera": "두 정비병과 노트북을 함께 보여 주고, 화면 속 임펠러 스캔 형상을 가까이 보여 준다.",
@@ -1809,18 +1809,18 @@
     {
       "id": "F34",
       "order": 34,
-      "title": "F34",
-      "part": "국방사업단 · 3D 프린팅",
+      "title": "F34 · 지구본 · 창원 연구소 · 귀환",
+      "part": "지구본 · 창원 연구소 · 귀환",
       "group": "국방사업단",
-      "description": "함정 안에서 부품을 3D 프린트해 다시 달아 놓는다",
-      "camera": "데이터 빛이 함정에 닿는 순간 내부로 전환.",
+      "description": "지구본에서 창원 연구소를 거쳐 함정으로 귀환한다.",
+      "camera": "지구본에서 창원 연구소로 내려간 뒤, 빛줄기를 따라 함정으로 돌아간다.",
       "duration": 8,
       "status": "ok",
       "defaultVersionId": "F34-v2--video-v1",
       "versions": [
         {
           "id": "F34-v2--video-v1",
-          "label": "video-v1 · F34-v2 · 11.19 15:38",
+          "label": "기존 F34 자료 (함내 부품 제작) · video-v1 · F34-v2 · 11.19 15:38",
           "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F34-v2--video-v1.mp4",
           "poster": "posters/F34-v2--video-v1.jpg",
           "bytes": 10569794,
@@ -1834,7 +1834,7 @@
         },
         {
           "id": "F34--video-v1",
-          "label": "video-v1 · F34 · 11.19 14:45",
+          "label": "기존 F34 자료 (함내 부품 제작) · video-v1 · F34 · 11.19 14:45",
           "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F34--video-v1.mp4",
           "poster": "posters/F34--video-v1.jpg",
           "bytes": 17709073,
@@ -1851,72 +1851,41 @@
     {
       "id": "F35",
       "order": 35,
-      "title": "F35",
-      "part": "로드맵 · 항로",
-      "group": "클로징",
-      "description": "새벽 항로에서 함정이 부표 세 개를 지나 나아간다",
-      "camera": "함정 뒤쪽 위에서 항로를 따라 전진. 연도는 후반 합성.",
-      "duration": 8,
-      "status": "ok",
-      "defaultVersionId": "F35-v2--video-v1",
-      "versions": [
-        {
-          "id": "F35-v2--video-v1",
-          "label": "video-v1 · F35-v2 · 11.19 15:38",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F35-v2--video-v1.mp4",
-          "poster": "posters/F35-v2--video-v1.jpg",
-          "bytes": 29992984,
-          "mtime": "2026-11-19T15:38:47+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F35--video-v1",
-          "label": "video-v1 · F35 · 11.19 14:46",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F35--video-v1.mp4",
-          "poster": "posters/F35--video-v1.jpg",
-          "bytes": 31311051,
-          "mtime": "2026-11-19T14:46:43+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        }
-      ]
+      "title": "F35 · 함내 3D 프린팅",
+      "part": "기관실 · 임펠러 3D 프린팅",
+      "group": "국방사업단",
+      "description": "같은 함 안에서 승조원이 수리된 부품 데이터를 받고, 3D 프린터가 임펠러를 층층이 출력한 뒤, 승조원이 다시 장착한다.",
+      "camera": "같은 함 안에서 데이터 수신, 임펠러의 층별 출력, 승조원의 재장착을 차례로 보여 준다.",
+      "duration": 15,
+      "status": "missing",
+      "defaultVersionId": null,
+      "versions": []
     },
     {
       "id": "F36",
       "order": 36,
-      "title": "F36",
-      "part": "클로징 · 로고",
+      "title": "F36 · 부표 3개가 있는 항로",
+      "part": "부표 3개가 있는 항로",
+      "group": "클로징",
+      "description": "새벽 항로에서 함정이 부표 세 개를 지나 나아간다",
+      "camera": "함정 뒤쪽 위에서 항로를 따라 전진. 연도는 후반 합성.",
+      "duration": 8,
+      "status": "missing",
+      "defaultVersionId": null,
+      "versions": []
+    },
+    {
+      "id": "F37",
+      "order": 37,
+      "title": "F37 · 클로징",
+      "part": "클로징",
       "group": "클로징",
       "description": "해가 뜨는 바다로 함정이 나가고 하늘에 로고가 놓인다",
       "camera": "함정 뒤에서 천천히 상승. 로고는 후반 합성.",
       "duration": 8,
-      "status": "ok",
-      "defaultVersionId": "F36--video-v1",
-      "versions": [
-        {
-          "id": "F36--video-v1",
-          "label": "video-v1 · F36 · 11.19 14:47",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F36--video-v1.mp4",
-          "poster": "posters/F36--video-v1.jpg",
-          "bytes": 25609610,
-          "mtime": "2026-11-19T14:47:32+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        }
-      ]
+      "status": "missing",
+      "defaultVersionId": null,
+      "versions": []
     }
   ]
 }

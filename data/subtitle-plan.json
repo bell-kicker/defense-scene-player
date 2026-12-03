@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "project": "defense-promo-2026",
-  "updatedAt": "2026-12-03T10:58:49+09:00",
+  "updatedAt": "2026-12-03T19:02:46+09:00",
   "tone": "documentary",
   "canvas": {
     "width": 1920,
@@ -169,10 +169,7 @@
     {
       "id": "act5",
       "title": "클로징",
-      "sceneIds": [
-        "F35",
-        "F36"
-      ],
+      "sceneIds": [],
       "targetSec": 16
     }
   ],
@@ -1555,80 +1552,6 @@
           "anchorV": "top",
           "inFadeSec": 0.2,
           "outFadeSec": 0.2
-        }
-      ]
-    },
-    {
-      "sceneId": "F35",
-      "order": 32,
-      "label": "로드맵 · 항로",
-      "actId": "act5",
-      "durationSec": 8,
-      "fileDurationSec": 8.042,
-      "versionId": "F24-v2--video-v1",
-      "cues": [
-        {
-          "id": "F35-c1",
-          "role": "titleCard",
-          "text": "로드맵\n앞으로의 항로",
-          "startSec": 0.8,
-          "endSec": 6,
-          "fontPreset": "serif",
-          "fontSizePx1080": 56,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "topLeft",
-          "xPercent": 6,
-          "yPercent": 10,
-          "align": "left",
-          "anchorV": "top",
-          "inFadeSec": 0.4,
-          "outFadeSec": 0.4
-        }
-      ]
-    },
-    {
-      "sceneId": "F36",
-      "order": 33,
-      "label": "클로징 · 로고",
-      "actId": "act5",
-      "durationSec": 8,
-      "fileDurationSec": 8.042,
-      "versionId": "F25--video-v1",
-      "cues": [
-        {
-          "id": "F36-c1",
-          "role": "titleCard",
-          "text": "국방사업단\n함정의 다음 항해를 함께 준비합니다",
-          "startSec": 1,
-          "endSec": 7.2,
-          "fontPreset": "serif",
-          "fontSizePx1080": 60,
-          "color": "#FFFFFF",
-          "outlineColor": "#000000",
-          "outlinePx": 2,
-          "shadowPx": 2,
-          "box": {
-            "enabled": false,
-            "color": "#000000",
-            "opacity": 0.55,
-            "padPx": 16
-          },
-          "positionPreset": "bottom",
-          "xPercent": 50,
-          "yPercent": 88,
-          "align": "center",
-          "anchorV": "bottom",
-          "inFadeSec": 0.4,
-          "outFadeSec": 0.4
         }
       ]
     }

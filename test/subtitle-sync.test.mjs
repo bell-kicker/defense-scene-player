@@ -59,12 +59,12 @@ function setup({ remote = shared, stored = {}, token } = {}) {
     remote: () => file, puts: () => calls.filter((c) => c.init.method === "PUT") };
 }
 
-test("seed and shared plans retain the 33 numbered scenes covered by the subtitle plans", () => {
+test("seed and shared plans retain the 31 numbered scenes covered by the subtitle plans", () => {
   const { Plan } = setup();
   for (const plan of [seed, shared]) {
     assert.deepEqual([...Plan.validate(plan).errors], []);
     const ids = plan.scenes.map((s) => s.sceneId);
-    assert.deepEqual(ids, Array.from({ length: 36 }, (_, index) =>
+    assert.deepEqual(ids, Array.from({ length: 34 }, (_, index) =>
       "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F18" && id !== "F26" && id !== "F32"));
   }
   const f28 = shared.scenes.find((s) => s.sceneId === "F28");
@@ -129,7 +129,7 @@ test("a pre-sync localStorage draft keeps PD edits on top of the shared plan", a
   const plan = await Sync.loadInitial();
   assert.equal(plan.scenes.find((s) => s.sceneId === "F06").cues[0].text, "PD 수정");
   assert.equal(plan.scenes.find((s) => s.sceneId === "F28").label, "전환 · 정박지 도크");
-  assert.equal(plan.scenes.length, 33);
+  assert.equal(plan.scenes.length, 31);
   assert.equal(Sync.isPending(), true);
   assert.ok(timers.length > 0);
 });

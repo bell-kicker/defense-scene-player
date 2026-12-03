@@ -8,7 +8,7 @@
   const positions = ["topLeft", "top", "topRight", "left", "center", "right",
     "bottomLeft", "bottom", "bottomRight", "custom"];
   // The subtitle plans retain the 33 scenes with published clips.
-  const sceneIds = Array.from({ length: 36 }, (_, index) =>
+  const sceneIds = Array.from({ length: 34 }, (_, index) =>
     "F" + String(index + 1).padStart(2, "0")).filter(id => id !== "F18" && id !== "F26" && id !== "F32");
 
   const memory = new Map();
