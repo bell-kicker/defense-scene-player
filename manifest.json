@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:53:14+09:00",
+  "generatedAt": "2026-12-04T13:59:39+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -25,48 +25,6 @@
           "durationSec": 15.042,
           "width": 1920,
           "height": 1056,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-blender-v10--root",
-          "label": "루트 · F01-blender-v10 · 11.26 15:32",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-blender-v10--root.mp4",
-          "poster": "posters/F01-blender-v10--root.jpg",
-          "bytes": 10447436,
-          "mtime": "2026-11-26T15:32:53+09:00",
-          "durationSec": 16,
-          "width": 1920,
-          "height": 1080,
-          "videoCodec": "h264",
-          "audioCodec": null,
-          "faststart": true
-        },
-        {
-          "id": "F01-v6-fan-15s--root",
-          "label": "루트 · F01-v6-fan-15s · 11.19 15:49",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-v6-fan-15s--root.mp4",
-          "poster": "posters/F01-v6-fan-15s--root.jpg",
-          "bytes": 20396631,
-          "mtime": "2026-11-19T15:49:35+09:00",
-          "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-v5-fan-15s--root",
-          "label": "루트 · F01-v5-fan-15s · 11.19 14:49",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-v5-fan-15s--root.mp4",
-          "poster": "posters/F01-v5-fan-15s--root.jpg",
-          "bytes": 10302394,
-          "mtime": "2026-11-19T14:49:12+09:00",
-          "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
           "videoCodec": "h264",
           "audioCodec": "aac",
           "faststart": true
@@ -114,62 +72,6 @@
           "faststart": true
         },
         {
-          "id": "F01-close-v7-1080-10s--root",
-          "label": "루트 · F01-close-v7-1080-10s · 11.17 18:05",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-close-v7-1080-10s--root.mp4",
-          "poster": "posters/F01-close-v7-1080-10s--root.jpg",
-          "bytes": 7934707,
-          "mtime": "2026-11-17T18:05:30+09:00",
-          "durationSec": 10.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-close-v6-1080-10s--root",
-          "label": "루트 · F01-close-v6-1080-10s · 11.17 18:04",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-close-v6-1080-10s--root.mp4",
-          "poster": "posters/F01-close-v6-1080-10s--root.jpg",
-          "bytes": 13758048,
-          "mtime": "2026-11-17T18:04:30+09:00",
-          "durationSec": 10.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-close-v3-1080-10s--root",
-          "label": "루트 · F01-close-v3-1080-10s · 11.17 17:57",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-close-v3-1080-10s--root.mp4",
-          "poster": "posters/F01-close-v3-1080-10s--root.jpg",
-          "bytes": 21727944,
-          "mtime": "2026-11-17T17:57:42+09:00",
-          "durationSec": 10.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-v3-black-15s--root",
-          "label": "루트 · F01-v3-black-15s · 11.17 17:18",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F01-v3-black-15s--root.mp4",
-          "poster": "posters/F01-v3-black-15s--root.jpg",
-          "bytes": 37250032,
-          "mtime": "2026-11-17T17:18:32+09:00",
-          "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
           "id": "F01-v4-worker-15s--root",
           "label": "루트 · F01-v4-worker-15s · 11.17 17:17",
           "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F01-v4-worker-15s--root.mp4",
@@ -191,20 +93,6 @@
           "bytes": 26917629,
           "mtime": "2026-11-17T17:11:56+09:00",
           "durationSec": 15.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "F01-v1--root",
-          "label": "루트 · F01-v1 · 11.17 17:08",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F01-v1--root.mp4",
-          "poster": "posters/F01-v1--root.jpg",
-          "bytes": 20382253,
-          "mtime": "2026-11-17T17:08:00+09:00",
-          "durationSec": 8.042,
           "width": 1920,
           "height": 1088,
           "videoCodec": "h264",
@@ -1255,10 +1143,24 @@
       "group": "국방사업단",
       "description": "카메라가 지구를 한 바퀴 돌아 바다로 떨어진다",
       "camera": "지구 중심축을 돈 뒤 바다로 낙하.",
-      "duration": 8,
+      "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F22--video-v1",
+      "defaultVersionId": "F22-take1--root",
       "versions": [
+        {
+          "id": "F22-take1--root",
+          "label": "F22 1차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F22-take1--root.mp4",
+          "poster": "posters/F22-take1--root.jpg",
+          "bytes": 12683913,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F22--video-v1",
           "label": "video-v1 · F22 · 11.19 14:37",
@@ -1339,10 +1241,38 @@
       "group": "국방사업단",
       "description": "해저의 수직 줄에 매달린 계류기뢰를 EOD 로봇이 끊는다",
       "camera": "완전 수중. 수직 줄만. 수면과 함정은 보이지 않는다.",
-      "duration": 8,
+      "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F24-v2--video-v1",
+      "defaultVersionId": "F24-take2--root",
       "versions": [
+        {
+          "id": "F24-take2--root",
+          "label": "F24 2차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m1/media/F24-take2--root.mp4",
+          "poster": "posters/F24-take2--root.jpg",
+          "bytes": 9522778,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F24-take1--root",
+          "label": "F24 1차",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F24-take1--root.mp4",
+          "poster": "posters/F24-take1--root.jpg",
+          "bytes": 10866467,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F24-v2--video-v1",
           "label": "video-v1 · F24-v2 · 11.19 15:45",
@@ -1381,10 +1311,24 @@
       "group": "국방사업단",
       "description": "떠오른 기뢰를 소해함이 크레인으로 건진다",
       "camera": "수면 바로 위 고정, 낮은 전면 3/4, 24mm. F28과 같은 위치.",
-      "duration": 8,
+      "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F25-v2--video-v1",
+      "defaultVersionId": "F25-take1--root",
       "versions": [
+        {
+          "id": "F25-take1--root",
+          "label": "F25 1차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F25-take1--root.mp4",
+          "poster": "posters/F25-take1--root.jpg",
+          "bytes": 15199947,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F25-v2--video-v1",
           "label": "video-v1 · F25-v2 · 11.19 15:49",
@@ -1423,10 +1367,39 @@
       "group": "국방사업단",
       "description": "멈춰 있는 이순신함 한쪽 면에 수중청소로봇 2대가 붙어 선체를 따라 횡으로 이동하는 모습을 먼 거리에서 보여 준다.",
       "camera": "3배 먼 거리, 카메라는 함정을 따라 조금씩 이동(PD #5925). 수면 위·아래가 함께 보이는 확정 첫 프레임 구도.",
-      "duration": 8,
-      "status": "missing",
-      "defaultVersionId": null,
-      "versions": []
+      "duration": 15,
+      "status": "ok",
+      "defaultVersionId": "F26-take2--root",
+      "versions": [
+        {
+          "id": "F26-take2--root",
+          "label": "F26 2차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F26-take2--root.mp4",
+          "poster": "posters/F26-take2--root.jpg",
+          "bytes": 12426206,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F26-take1--root",
+          "label": "F26 1차",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F26-take1--root.mp4",
+          "poster": "posters/F26-take1--root.jpg",
+          "bytes": 10797264,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
     },
     {
       "id": "F27",
@@ -1453,62 +1426,6 @@
           "videoCodec": "h264",
           "audioCodec": "aac",
           "faststart": true
-        },
-        {
-          "id": "04-hull-robot-barnacle-clean-1080p--root",
-          "label": "루트 · 04-hull-robot-barnacle-clean-1080p · 11.30 13:17",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/04-hull-robot-barnacle-clean-1080p--root.mp4",
-          "poster": "posters/04-hull-robot-barnacle-clean-1080p--root.jpg",
-          "bytes": 26928577,
-          "mtime": "2026-11-30T13:17:57+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "hull-robot-B2-same-robot-clean-1080p-v4--root",
-          "label": "루트 · hull-robot-B2-same-robot-clean-1080p-v4 · 11.30 11:44",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/hull-robot-B2-same-robot-clean-1080p-v4--root.mp4",
-          "poster": "posters/hull-robot-B2-same-robot-clean-1080p-v4--root.jpg",
-          "bytes": 26026787,
-          "mtime": "2026-11-30T11:44:45+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "hull-robot-B2-same-robot-clean-1080p-v3--root",
-          "label": "루트 · hull-robot-B2-same-robot-clean-1080p-v3 · 11.30 11:43",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/hull-robot-B2-same-robot-clean-1080p-v3--root.mp4",
-          "poster": "posters/hull-robot-B2-same-robot-clean-1080p-v3--root.jpg",
-          "bytes": 25280466,
-          "mtime": "2026-11-30T11:43:29+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
-        },
-        {
-          "id": "hull-robot-B2-brush-suction-clean-1080p--root",
-          "label": "루트 · hull-robot-B2-brush-suction-clean-1080p · 11.30 11:29",
-          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/hull-robot-B2-brush-suction-clean-1080p--root.mp4",
-          "poster": "posters/hull-robot-B2-brush-suction-clean-1080p--root.jpg",
-          "bytes": 29665244,
-          "mtime": "2026-11-30T11:29:23+09:00",
-          "durationSec": 8.042,
-          "width": 1920,
-          "height": 1088,
-          "videoCodec": "h264",
-          "audioCodec": "aac",
-          "faststart": true
         }
       ]
     },
@@ -1520,10 +1437,24 @@
       "group": "국방사업단",
       "description": "같은 카메라로 물이 빠지며 정박지 도크가 된다",
       "camera": "F25과 동일한 고정 카메라. 수위가 내려가며 장소가 바뀐다.",
-      "duration": 8,
+      "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F28-v2--video-v1",
+      "defaultVersionId": "F28-take1--root",
       "versions": [
+        {
+          "id": "F28-take1--root",
+          "label": "F28 1차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F28-take1--root.mp4",
+          "poster": "posters/F28-take1--root.jpg",
+          "bytes": 20690509,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F28-v2--video-v1",
           "label": "video-v1 · F28-v2 · 11.19 15:49",
@@ -1814,10 +1745,24 @@
       "group": "국방사업단",
       "description": "지구본에서 창원 연구소를 거쳐 함정으로 귀환한다.",
       "camera": "지구본에서 창원 연구소로 내려간 뒤, 빛줄기를 따라 함정으로 돌아간다.",
-      "duration": 8,
+      "duration": 15,
       "status": "ok",
-      "defaultVersionId": "F34-v2--video-v1",
+      "defaultVersionId": "F34-take1--root",
       "versions": [
+        {
+          "id": "F34-take1--root",
+          "label": "F34 1차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F34-take1--root.mp4",
+          "poster": "posters/F34-take1--root.jpg",
+          "bytes": 15534954,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
         {
           "id": "F34-v2--video-v1",
           "label": "기존 F34 자료 (함내 부품 제작) · video-v1 · F34-v2 · 11.19 15:38",
@@ -1857,9 +1802,24 @@
       "description": "같은 함 안에서 승조원이 수리된 부품 데이터를 받고, 3D 프린터가 임펠러를 층층이 출력한 뒤, 승조원이 다시 장착한다.",
       "camera": "같은 함 안에서 데이터 수신, 임펠러의 층별 출력, 승조원의 재장착을 차례로 보여 준다.",
       "duration": 15,
-      "status": "missing",
-      "defaultVersionId": null,
-      "versions": []
+      "status": "ok",
+      "defaultVersionId": "F35-take1--root",
+      "versions": [
+        {
+          "id": "F35-take1--root",
+          "label": "F35 1차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F35-take1--root.mp4",
+          "poster": "posters/F35-take1--root.jpg",
+          "bytes": 13002055,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
     },
     {
       "id": "F36",
@@ -1911,10 +1871,39 @@
       "group": "클로징",
       "description": "해가 뜨는 바다로 함정이 나가고 하늘에 로고가 놓인다",
       "camera": "함정 뒤에서 천천히 상승. 로고는 후반 합성.",
-      "duration": 8,
-      "status": "missing",
-      "defaultVersionId": null,
-      "versions": []
+      "duration": 15,
+      "status": "ok",
+      "defaultVersionId": "F37-take2--root",
+      "versions": [
+        {
+          "id": "F37-take2--root",
+          "label": "F37 2차 (PD 승인)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F37-take2--root.mp4",
+          "poster": "posters/F37-take2--root.jpg",
+          "bytes": 33238495,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F37-take1--root",
+          "label": "F37 1차",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F37-take1--root.mp4",
+          "poster": "posters/F37-take1--root.jpg",
+          "bytes": 24414558,
+          "mtime": "2026-12-04T13:59:39+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
     }
   ]
 }
