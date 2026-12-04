@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:02:46+09:00",
+  "generatedAt": "2026-12-04T11:53:14+09:00",
   "title": "국방사업단 홍보영상 — 씬별 재생",
   "timezone": "Asia/Seoul",
   "scenes": [
@@ -1869,10 +1869,39 @@
       "group": "클로징",
       "description": "새벽 항로에서 함정이 부표 세 개를 지나 나아간다",
       "camera": "함정 뒤쪽 위에서 항로를 따라 전진. 연도는 후반 합성.",
-      "duration": 8,
-      "status": "missing",
-      "defaultVersionId": null,
-      "versions": []
+      "duration": 15,
+      "status": "ok",
+      "defaultVersionId": "F36-take5--root",
+      "versions": [
+        {
+          "id": "F36-take5--root",
+          "label": "F36 5차본 (PD 확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m2/media/F36-take5--root.mp4",
+          "poster": "posters/F36-take5--root.jpg",
+          "bytes": 26734538,
+          "mtime": "2026-12-04T11:53:14+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        },
+        {
+          "id": "F36-take4--root",
+          "label": "F36 4차본 (PD 확정)",
+          "src": "https://bell-kicker.github.io/defense-scene-player-m3/media/F36-take4--root.mp4",
+          "poster": "posters/F36-take4--root.jpg",
+          "bytes": 31586083,
+          "mtime": "2026-12-04T11:53:14+09:00",
+          "durationSec": 15,
+          "width": 1920,
+          "height": 1080,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "faststart": true
+        }
+      ]
     },
     {
       "id": "F37",
